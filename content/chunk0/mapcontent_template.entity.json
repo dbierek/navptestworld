@@ -1,0 +1,5432 @@
+{
+	"tempHash": "005F0E8924FDE964",
+	"tbluHash": "002BC6FCB33ACCA6",
+	"rootEntity": "fffffffffffffffe",
+	"entities": {
+		"fffffffffffffffe": {
+			"parent": null,
+			"name": "Scene",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint"
+		},
+		"cafe1ab0a9f733f2": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapSpaceConfig_Background",
+			"factory": "[modules:/zuimapspaceconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimapspaceconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -30.75 }
+					}
+				},
+				"m_aInclusions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafee0771f2d6cab"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe60ecd1e00b62": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S0_FloorInside_Surroundings",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.800000011920929
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_floorinside.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -0.75, "y": -42.0 },
+								{ "x": 5.5, "y": -42.0 },
+								{ "x": 5.5, "y": -46.5 },
+								{ "x": 3.75, "y": -46.5 },
+								{ "x": 3.75, "y": -46.0 },
+								{ "x": 2.5, "y": -46.0 },
+								{ "x": 2.5, "y": -46.5 },
+								{ "x": -0.75, "y": -46.5 },
+								{ "x": -0.75, "y": -42.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -39.75, "y": -22.75 },
+								{ "x": -43.0, "y": -22.75 },
+								{ "x": -43.0, "y": -23.25 },
+								{ "x": -44.0, "y": -23.25 },
+								{ "x": -44.0, "y": -22.75 },
+								{ "x": -46.0, "y": -22.75 },
+								{ "x": -46.0, "y": -27.5 },
+								{ "x": -39.75, "y": -27.5 },
+								{ "x": -39.75, "y": -22.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d",
+					"postInit": true
+				}
+			}
+		},
+		"cafee5a3f25477af": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S3_Limits",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 12.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_limits.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -22.5, "y": 21.25 },
+								{ "x": -22.5, "y": 16.75 },
+								{ "x": -18.5, "y": 16.75 },
+								{ "x": -18.5, "y": 21.25 },
+								{ "x": -22.5, "y": 21.25 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d",
+					"postInit": true
+				}
+			}
+		},
+		"cafe45b714cb10ef": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Cave",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_solidwall.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_eMarkerExportMode": {
+					"type": "EMarkerInclusionMode",
+					"value": "MIM_DEFAULT"
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5c0314f11584": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Slice_Facility_Hangar_2",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 7.199999809265137
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 300.0, "y": 300.0, "z": 5.0 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeeffbc2ea0de2": {
+			"parent": "cafe5688fe4db6f8",
+			"name": "AreaDiscovered_Landing",
+			"factory": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 1.2492769956588743,
+							"y": 41.36100006103515,
+							"z": -1.469318985939026
+						}
+					}
+				},
+				"m_pTextLine": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_graduation.sweetmenutext?/map_areadiscovered_graduation_landing.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "AD_GRADUATION_LANDING"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "14f9757c-024a-4746-8c77-6e2fee412dea"
+				},
+				"AreasEntered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe678ddf78c68e"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafea87ab24ed3a4": {
+			"parent": "cafe5688fe4db6f8",
+			"name": "AreaDiscovered_Reception",
+			"factory": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 8.53105354309082,
+							"y": -11.938249588012695,
+							"z": -1.4603420495986938
+						}
+					}
+				},
+				"m_pTextLine": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_graduation.sweetmenutext?/map_areadiscovered_graduation_reception.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "AD_GRADUATION_RECEPTION"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "717ec492-53dc-43a4-bda5-e782fb41e3bc"
+				},
+				"AreasEntered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe830befe27bb3"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe0792b59a23f1": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Icons_Slice0",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee0771f2d6cab": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Slice_Facility_Background",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 900.0, "y": 900.0, "z": 5.5 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe278579284874": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Icons_Slice1",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe678ddf78c68e": {
+			"parent": "cafeeffbc2ea0de2",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.8896920084953308,
+							"y": 0.2627600133419037,
+							"z": 0.9983779788017272
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 39.676300048828125,
+						"y": 22.752199172973633,
+						"z": 4.533979892730713
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeeffbc2ea0de2"
+				}
+			}
+		},
+		"cafe6bebbb321108": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S2_Limits",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 7.199999809265137
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_limits.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -22.5, "y": 21.25 },
+								{ "x": -22.5, "y": 16.75 },
+								{ "x": -18.5, "y": 16.75 },
+								{ "x": -18.5, "y": 21.25 },
+								{ "x": -22.5, "y": 21.25 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d",
+					"postInit": true
+				}
+			}
+		},
+		"cafe33c216aed02d": {
+			"parent": "cafe278579284874",
+			"name": "StaticStairTrackerDown02",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerdown.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerdown.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 21.12019920349121,
+							"y": -13.75,
+							"z": 0.7703440189361572
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb638c1044b2d": {
+			"parent": "cafe5a8a91b6a7f3",
+			"name": "HANGAR",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zspatialentity.class].entitytype,[modules:/zlocalgridaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zspatialentity.class].entitytype,[modules:/zlocalgridaspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_fGridSize": { "type": "float32", "value": 0.25 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafee4d27dd74aa6": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapLayerConfig_Background",
+			"factory": "[modules:/zuimaplayerconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimaplayerconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaces": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1ab0a9f733f2"]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe62c66c0d28b4": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S2_Stairs",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 7.199999809265137
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_stairsup.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -23.5, "y": -7.25 },
+								{ "x": -26.0, "y": -7.25 },
+								{ "x": -26.0, "y": -12.5 },
+								{ "x": -23.5, "y": -12.5 },
+								{ "x": -23.5, "y": -7.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 19.25, "y": -15.75 },
+								{ "x": 12.5, "y": -15.75 },
+								{ "x": 12.5, "y": -18.25 },
+								{ "x": 19.25, "y": -18.25 },
+								{ "x": 19.25, "y": -15.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafeeb2a2c3fb842": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Slice_Facility_Hangar_3",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 12.82981014251709
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 300.0,
+						"y": 300.0,
+						"z": 6.208010196685791
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeeee2da6cecfd": {
+			"parent": "cafe41dba395216a",
+			"name": "MapStructure_Facility_Hangar",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe359470a7dbb7": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S3_Railings",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 12.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_railings.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": 19.25, "y": -18.25 },
+								{ "x": 12.5, "y": -18.25 },
+								{ "x": 12.5, "y": -18.75 },
+								{ "x": 18.75, "y": -18.75 },
+								{ "x": 18.75, "y": -19.75 },
+								{ "x": 23.0, "y": -19.75 },
+								{ "x": 23.0, "y": 27.0 },
+								{ "x": 15.75, "y": 27.0 },
+								{ "x": 15.75, "y": 26.5 },
+								{ "x": 22.5, "y": 26.5 },
+								{ "x": 22.5, "y": -19.25 },
+								{ "x": 19.25, "y": -19.25 },
+								{ "x": 19.25, "y": -18.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -19.75, "y": -15.25 },
+								{ "x": 19.25, "y": -15.25 },
+								{ "x": 19.25, "y": -15.75 },
+								{ "x": -19.75, "y": -15.75 },
+								{ "x": -19.75, "y": -15.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -10.0, "y": -3.25 },
+								{ "x": -10.0, "y": 0.75 },
+								{ "x": -4.25, "y": 0.75 },
+								{ "x": -4.25, "y": -3.25 },
+								{ "x": -4.75, "y": -3.25 },
+								{ "x": -4.75, "y": 0.25 },
+								{ "x": -9.5, "y": 0.25 },
+								{ "x": -9.5, "y": -3.25 },
+								{ "x": -10.0, "y": -3.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 5.0, "y": -3.25 },
+								{ "x": 5.0, "y": 0.75 },
+								{ "x": 10.75, "y": 0.75 },
+								{ "x": 10.75, "y": -3.25 },
+								{ "x": 10.25, "y": -3.25 },
+								{ "x": 10.25, "y": 0.25 },
+								{ "x": 5.5, "y": 0.25 },
+								{ "x": 5.5, "y": -3.25 },
+								{ "x": 5.0, "y": -3.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 10.75, "y": 26.5 },
+								{ "x": 10.75, "y": 23.0 },
+								{ "x": 5.0, "y": 23.0 },
+								{ "x": 5.0, "y": 26.5 },
+								{ "x": 5.5, "y": 26.5 },
+								{ "x": 5.5, "y": 23.5 },
+								{ "x": 10.25, "y": 23.5 },
+								{ "x": 10.25, "y": 26.5 },
+								{ "x": 10.75, "y": 26.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -4.25, "y": 26.5 },
+								{ "x": -4.75, "y": 26.5 },
+								{ "x": -4.75, "y": 23.5 },
+								{ "x": -9.5, "y": 23.5 },
+								{ "x": -9.5, "y": 26.5 },
+								{ "x": -10.0, "y": 26.5 },
+								{ "x": -10.0, "y": 23.0 },
+								{ "x": -4.25, "y": 23.0 },
+								{ "x": -4.25, "y": 26.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -15.0, "y": 27.0 },
+								{ "x": -26.5, "y": 27.0 },
+								{ "x": -26.5, "y": -6.75 },
+								{ "x": -26.0, "y": -6.75 },
+								{ "x": -26.0, "y": 26.5 },
+								{ "x": -15.0, "y": 26.5 },
+								{ "x": -15.0, "y": 27.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 22.5, "y": -19.75 },
+								{ "x": 23.0, "y": -19.75 },
+								{ "x": 23.0, "y": -25.75 },
+								{ "x": -26.5, "y": -25.75 },
+								{ "x": -26.5, "y": -15.75 },
+								{ "x": -26.0, "y": -15.75 },
+								{ "x": -26.0, "y": -25.25 },
+								{ "x": 22.5, "y": -25.25 },
+								{ "x": 22.5, "y": -19.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe830befe27bb3": {
+			"parent": "cafea87ab24ed3a4",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 14.76729965209961,
+						"y": 12.36489963531494,
+						"z": 1.9480299949645996
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -0.6594539880752563,
+							"y": -5.682437896728516,
+							"z": 0.18172499537467957
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea87ab24ed3a4"
+				}
+			}
+		},
+		"cafe92b452066f1d": {
+			"parent": "cafe5ee02d7cfe84",
+			"name": "_scene_polarbear_005",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/menumap.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/menumap.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pMetaDataResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/scenes/missions/thefacility/_scene_polarbear_005.worldmapmetadata.json].pc_json",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"cafe951abd14a7eb": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapLayerConfig_2",
+			"factory": "[modules:/zuimaplayerconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimaplayerconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaces": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed57b6fac6bc2"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe31b308c495ba": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S3_SolidWalls",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 12.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_solidwall.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -19.75, "y": -6.75 },
+								{ "x": -26.5, "y": -6.75 },
+								{ "x": -26.5, "y": -15.75 },
+								{ "x": -19.75, "y": -15.75 },
+								{ "x": -19.75, "y": -6.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -7.25, "y": -3.75 },
+								{ "x": -7.25, "y": -3.25 },
+								{ "x": -14.5, "y": -3.25 },
+								{ "x": -14.5, "y": 26.5 },
+								{ "x": 15.25, "y": 26.5 },
+								{ "x": 15.25, "y": 4.25 },
+								{ "x": 15.75, "y": 4.25 },
+								{ "x": 15.75, "y": 27.0 },
+								{ "x": -15.0, "y": 27.0 },
+								{ "x": -15.0, "y": -3.75 },
+								{ "x": -7.25, "y": -3.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.75, "y": 4.5 },
+								{ "x": 15.25, "y": 4.5 },
+								{ "x": 15.25, "y": -3.25 },
+								{ "x": -5.75, "y": -3.25 },
+								{ "x": -5.75, "y": -3.75 },
+								{ "x": 15.75, "y": -3.75 },
+								{ "x": 15.75, "y": 4.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -0.75, "y": -46.5 },
+								{ "x": -0.75, "y": -42.0 },
+								{ "x": 5.5, "y": -42.0 },
+								{ "x": 5.5, "y": -46.5 },
+								{ "x": -0.75, "y": -46.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -45.75, "y": -22.75 },
+								{ "x": -39.75, "y": -22.75 },
+								{ "x": -39.75, "y": -27.25 },
+								{ "x": -45.75, "y": -27.25 },
+								{ "x": -45.75, "y": -22.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe71fe075121dd": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S1_Stairs",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 2.700000047683716
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_stairsup.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": 19.75, "y": -15.25 },
+								{ "x": 22.5, "y": -15.25 },
+								{ "x": 22.5, "y": -7.5 },
+								{ "x": 19.75, "y": -7.5 },
+								{ "x": 19.75, "y": -15.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 12.5, "y": 17.0 },
+								{ "x": 12.5, "y": 23.75 },
+								{ "x": 15.25, "y": 23.75 },
+								{ "x": 15.25, "y": 17.0 },
+								{ "x": 12.5, "y": 17.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -23.0, "y": -6.0 },
+								{ "x": -20.5, "y": -6.0 },
+								{ "x": -20.5, "y": -12.5 },
+								{ "x": -23.0, "y": -12.5 },
+								{ "x": -23.0, "y": -6.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -23.5, "y": -6.0 },
+								{ "x": -26.0, "y": -6.0 },
+								{ "x": -26.0, "y": -12.5 },
+								{ "x": -23.5, "y": -12.5 },
+								{ "x": -23.5, "y": -6.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 18.75, "y": -15.75 },
+								{ "x": 12.5, "y": -15.75 },
+								{ "x": 12.5, "y": -18.25 },
+								{ "x": 18.75, "y": -18.25 },
+								{ "x": 18.75, "y": -15.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafee05695b6fdc7": {
+			"parent": "cafe0792b59a23f1",
+			"name": "StaticStairTrackerUp03",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -21.75,
+							"y": -9.0,
+							"z": -0.4688439965248108
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe3e60bf38d66b": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Rooftops",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_rooftops.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": []
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe446e1a55b6a7": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S0_SolidWalls",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.800000011920929
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_solidwall.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -26.5, "y": 27.0 },
+								{ "x": -7.0, "y": 27.0 },
+								{ "x": -7.0, "y": 26.5 },
+								{ "x": -14.5, "y": 26.5 },
+								{ "x": -14.5, "y": 24.75 },
+								{ "x": -15.0, "y": 24.75 },
+								{ "x": -15.0, "y": 26.5 },
+								{ "x": -26.0, "y": 26.5 },
+								{ "x": -26.0, "y": 20.25 },
+								{ "x": -26.5, "y": 20.25 },
+								{ "x": -26.5, "y": 27.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -26.5, "y": 14.75 },
+								{ "x": -26.0, "y": 14.75 },
+								{ "x": -26.0, "y": 6.75 },
+								{ "x": -19.0, "y": 6.75 },
+								{ "x": -19.0, "y": 6.25 },
+								{ "x": -26.0, "y": 6.25 },
+								{ "x": -26.0, "y": -3.25 },
+								{ "x": -18.5, "y": -3.25 },
+								{ "x": -18.5, "y": -3.75 },
+								{ "x": -26.0, "y": -3.75 },
+								{ "x": -26.0, "y": -16.75 },
+								{ "x": -18.5, "y": -16.75 },
+								{ "x": -18.5, "y": -17.25 },
+								{ "x": -26.0, "y": -17.25 },
+								{ "x": -26.0, "y": -25.25 },
+								{ "x": -19.25, "y": -25.25 },
+								{ "x": -19.25, "y": -25.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -17.25, "y": -17.25 },
+								{ "x": -17.25, "y": -16.75 },
+								{ "x": -15.0, "y": -16.75 },
+								{ "x": -15.0, "y": -7.75 },
+								{ "x": -14.5, "y": -7.75 },
+								{ "x": -14.5, "y": -11.75 },
+								{ "x": -5.0, "y": -11.75 },
+								{ "x": -5.0, "y": -12.25 },
+								{ "x": -14.5, "y": -12.25 },
+								{ "x": -14.5, "y": -16.75 },
+								{ "x": -12.5, "y": -16.75 },
+								{ "x": -12.5, "y": -17.25 },
+								{ "x": -13.25, "y": -17.25 },
+								{ "x": -13.25, "y": -19.25 },
+								{ "x": -16.5, "y": -19.25 },
+								{ "x": -16.5, "y": -17.25 },
+								{ "x": -17.25, "y": -17.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -17.75, "y": -25.75 },
+								{ "x": -17.75, "y": -25.25 },
+								{ "x": -9.5, "y": -25.25 },
+								{ "x": -9.5, "y": -22.0 },
+								{ "x": -9.0, "y": -22.0 },
+								{ "x": -9.0, "y": -25.25 },
+								{ "x": 0.25, "y": -25.25 },
+								{ "x": 0.25, "y": -19.5 },
+								{ "x": -9.0, "y": -19.5 },
+								{ "x": -9.0, "y": -21.0 },
+								{ "x": -9.5, "y": -21.0 },
+								{ "x": -9.5, "y": -16.75 },
+								{ "x": -9.0, "y": -16.75 },
+								{ "x": -9.0, "y": -19.0 },
+								{ "x": 0.25, "y": -19.0 },
+								{ "x": 0.25, "y": -12.25 },
+								{ "x": -4.0, "y": -12.25 },
+								{ "x": -4.0, "y": -11.75 },
+								{ "x": 0.75, "y": -11.75 },
+								{ "x": 0.75, "y": -25.25 },
+								{ "x": 9.25, "y": -25.25 },
+								{ "x": 9.25, "y": -25.75 },
+								{ "x": -17.75, "y": -25.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -15.0, "y": 7.5 },
+								{ "x": -14.5, "y": 7.5 },
+								{ "x": -14.5, "y": 6.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -15.0, "y": 11.25 },
+								{ "x": -15.0, "y": 18.0 },
+								{ "x": -14.5, "y": 18.0 },
+								{ "x": -14.5, "y": 11.25 },
+								{ "x": -15.0, "y": 11.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 4.75, "y": -9.75 },
+								{ "x": 12.0, "y": -9.75 },
+								{ "x": 12.0, "y": -10.25 },
+								{ "x": 4.75, "y": -10.25 },
+								{ "x": 4.75, "y": -9.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -1.0, "y": -3.25 },
+								{ "x": -1.0, "y": -3.75 },
+								{ "x": 15.25, "y": -3.75 },
+								{ "x": 15.25, "y": -17.25 },
+								{ "x": 15.75, "y": -17.25 },
+								{ "x": 15.75, "y": -3.75 },
+								{ "x": 20.0, "y": -3.75 },
+								{ "x": 20.0, "y": -3.25 },
+								{ "x": -1.0, "y": -3.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 11.5, "y": -25.75 },
+								{ "x": 11.5, "y": -25.25 },
+								{ "x": 15.25, "y": -25.25 },
+								{ "x": 15.25, "y": -19.75 },
+								{ "x": 15.75, "y": -19.75 },
+								{ "x": 15.75, "y": -25.25 },
+								{ "x": 22.5, "y": -25.25 },
+								{ "x": 22.5, "y": -8.0 },
+								{ "x": 19.75, "y": -8.0 },
+								{ "x": 19.75, "y": -14.5 },
+								{ "x": 19.25, "y": -14.5 },
+								{ "x": 19.25, "y": -7.5 },
+								{ "x": 22.5, "y": -7.5 },
+								{ "x": 22.5, "y": -3.75 },
+								{ "x": 21.25, "y": -3.75 },
+								{ "x": 21.25, "y": -3.25 },
+								{ "x": 22.5, "y": -3.25 },
+								{ "x": 22.5, "y": 7.0 },
+								{ "x": 21.0, "y": 7.0 },
+								{ "x": 21.0, "y": 7.5 },
+								{ "x": 22.5, "y": 7.5 },
+								{ "x": 22.5, "y": 26.5 },
+								{ "x": 15.75, "y": 26.5 },
+								{ "x": 15.75, "y": 19.25 },
+								{ "x": 15.25, "y": 19.25 },
+								{ "x": 15.25, "y": 26.5 },
+								{ "x": 9.75, "y": 26.5 },
+								{ "x": 9.75, "y": 27.0 },
+								{ "x": 23.0, "y": 27.0 },
+								{ "x": 23.0, "y": -25.75 },
+								{ "x": 11.5, "y": -25.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.25, "y": 4.75 },
+								{ "x": 15.75, "y": 4.75 },
+								{ "x": 15.75, "y": 7.0 },
+								{ "x": 20.0, "y": 7.0 },
+								{ "x": 20.0, "y": 7.5 },
+								{ "x": 15.75, "y": 7.5 },
+								{ "x": 15.75, "y": 17.25 },
+								{ "x": 15.25, "y": 17.25 },
+								{ "x": 15.25, "y": 4.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.75, "y": 1.75 },
+								{ "x": 15.25, "y": 1.75 },
+								{ "x": 15.25, "y": 3.5 },
+								{ "x": 15.75, "y": 3.5 },
+								{ "x": 15.75, "y": 1.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 5.5, "y": -42.0 },
+								{ "x": -0.75, "y": -42.0 },
+								{ "x": -0.75, "y": -46.5 },
+								{ "x": 2.5, "y": -46.5 },
+								{ "x": 2.5, "y": -46.0 },
+								{ "x": -0.25, "y": -46.0 },
+								{ "x": -0.25, "y": -42.5 },
+								{ "x": 5.0, "y": -42.5 },
+								{ "x": 5.0, "y": -46.0 },
+								{ "x": 3.75, "y": -46.0 },
+								{ "x": 3.75, "y": -46.5 },
+								{ "x": 5.5, "y": -46.5 },
+								{ "x": 5.5, "y": -42.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -26.5, "y": -25.75 },
+								{ "x": -26.5, "y": 14.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -23.5, "y": -7.0 },
+								{ "x": -20.0, "y": -7.0 },
+								{ "x": -20.0, "y": -12.75 },
+								{ "x": -20.5, "y": -12.75 },
+								{ "x": -20.5, "y": -7.5 },
+								{ "x": -23.0, "y": -7.5 },
+								{ "x": -23.0, "y": -12.75 },
+								{ "x": -23.5, "y": -12.75 },
+								{ "x": -23.5, "y": -7.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -17.5, "y": -3.25 },
+								{ "x": -15.0, "y": -3.25 },
+								{ "x": -15.0, "y": 1.75 },
+								{ "x": -14.5, "y": 1.75 },
+								{ "x": -14.5, "y": -3.25 },
+								{ "x": -3.0, "y": -3.25 },
+								{ "x": -3.0, "y": -3.75 },
+								{ "x": -14.5, "y": -3.75 },
+								{ "x": -14.5, "y": -6.5 },
+								{ "x": -15.0, "y": -6.5 },
+								{ "x": -15.0, "y": -3.75 },
+								{ "x": -17.5, "y": -3.75 },
+								{ "x": -17.5, "y": -3.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -14.5, "y": 6.25 },
+								{ "x": -16.75, "y": 6.25 },
+								{ "x": -16.75, "y": 6.75 },
+								{ "x": -15.0, "y": 6.75 },
+								{ "x": -15.0, "y": 7.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 8.5, "y": 27.0 },
+								{ "x": 7.5, "y": 27.0 },
+								{ "x": 7.5, "y": 26.5 },
+								{ "x": 8.5, "y": 26.5 },
+								{ "x": 8.5, "y": 27.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafea470301e8edd": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Floor_Inside",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_floorinside.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": 70.0, "y": 70.0 },
+								{
+									"x": 43.088401794433594,
+									"y": 39.125301361083984
+								},
+								{
+									"x": 39.024898529052734,
+									"y": 43.11320114135742
+								},
+								{
+									"x": 34.64789962768555,
+									"y": 46.722801208496094
+								},
+								{
+									"x": 29.93600082397461,
+									"y": 49.90010070800781
+								},
+								{
+									"x": 24.92140007019043,
+									"y": 52.56949996948242
+								},
+								{
+									"x": 19.658300399780273,
+									"y": 54.75260162353515
+								},
+								{ "x": 14.25, "y": 56.5 },
+								{
+									"x": 8.645790100097656,
+									"y": 57.54199981689453
+								},
+								{ "x": 3.0, "y": 58.0 },
+								{ "x": -2.75, "y": 58.0 },
+								{
+									"x": -8.421759605407715,
+									"y": 57.54199981689453
+								},
+								{
+									"x": -13.98449993133545,
+									"y": 56.395301818847656
+								},
+								{
+									"x": -19.431299209594727,
+									"y": 54.75260162353515
+								},
+								{
+									"x": -24.6835994720459,
+									"y": 52.56949996948242
+								},
+								{
+									"x": -29.730600357055664,
+									"y": 49.90010070800781
+								},
+								{
+									"x": -34.45330047607422,
+									"y": 46.722801208496094
+								},
+								{
+									"x": -38.83409881591797,
+									"y": 43.12179946899414
+								},
+								{
+									"x": -42.87220001220703,
+									"y": 39.125301361083984
+								},
+								{ "x": -70.0, "y": 70.0 },
+								{ "x": 70.0, "y": 70.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -70.0, "y": -67.5 },
+								{
+									"x": -42.87220001220703,
+									"y": -38.81629943847656
+								},
+								{
+									"x": -38.89509963989258,
+									"y": -42.85810089111328
+								},
+								{ "x": -34.5, "y": -46.5 },
+								{
+									"x": -29.730600357055664,
+									"y": -49.6234016418457
+								},
+								{
+									"x": -24.694499969482425,
+									"y": -52.32529830932617
+								},
+								{ "x": -19.5, "y": -54.5 },
+								{
+									"x": -14.006099700927734,
+									"y": -56.129398345947266
+								},
+								{
+									"x": -8.421759605407715,
+									"y": -57.24250030517578
+								},
+								{ "x": -2.75, "y": -57.75 },
+								{ "x": 3.0, "y": -57.75 },
+								{
+									"x": 8.645790100097656,
+									"y": -57.24250030517578
+								},
+								{ "x": 14.25, "y": -56.129398345947266 },
+								{ "x": 19.75, "y": -54.5 },
+								{
+									"x": 24.92140007019043,
+									"y": -52.32529830932617
+								},
+								{
+									"x": 29.93600082397461,
+									"y": -49.6234016418457
+								},
+								{
+									"x": 34.64789962768555,
+									"y": -46.44609832763672
+								},
+								{
+									"x": 39.05730056762695,
+									"y": -42.85810089111328
+								},
+								{
+									"x": 43.088401794433594,
+									"y": -38.81629943847656
+								},
+								{ "x": 70.0, "y": -67.5 },
+								{ "x": 70.0, "y": -70.0 },
+								{ "x": -70.0, "y": -70.0 },
+								{ "x": -70.0, "y": -67.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -67.5, "y": 70.0 },
+								{ "x": -70.0, "y": 70.0 },
+								{ "x": -70.0, "y": -70.0 },
+								{
+									"x": -38.89509963989258,
+									"y": -42.85810089111328
+								},
+								{ "x": -34.5, "y": -46.5 },
+								{
+									"x": -38.89509963989258,
+									"y": -42.85810089111328
+								},
+								{
+									"x": -42.87220001220703,
+									"y": -38.81629943847656
+								},
+								{
+									"x": -46.50339889526367,
+									"y": -34.46099853515625
+								},
+								{
+									"x": -49.68069839477539,
+									"y": -29.662599563598633
+								},
+								{ "x": -52.0, "y": -25.25 },
+								{ "x": -54.5, "y": -19.5 },
+								{ "x": -56.25, "y": -14.0 },
+								{
+									"x": -57.278099060058594,
+									"y": -8.372349739074707
+								},
+								{ "x": -57.75, "y": -2.75 },
+								{ "x": -57.75, "y": 3.0 },
+								{
+									"x": -57.28889846801758,
+									"y": 8.67063045501709
+								},
+								{
+									"x": -56.165000915527344,
+									"y": 14.247200012207031
+								},
+								{
+									"x": -54.52230072021485,
+									"y": 19.68320083618164
+								},
+								{
+									"x": -52.33919906616211,
+									"y": 24.978700637817383
+								},
+								{
+									"x": -49.68069839477539,
+									"y": 29.92840003967285
+								},
+								{
+									"x": -46.50339889526367,
+									"y": 34.715999603271484
+								},
+								{
+									"x": -42.87220001220703,
+									"y": 39.125301361083984
+								},
+								{
+									"x": -38.83409881591797,
+									"y": 43.12179946899414
+								},
+								{ "x": -67.5, "y": 70.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 70.0, "y": -70.0 },
+								{ "x": 70.0, "y": 70.0 },
+								{ "x": 67.5, "y": 70.0 },
+								{
+									"x": 39.024898529052734,
+									"y": 43.11320114135742
+								},
+								{
+									"x": 43.088401794433594,
+									"y": 39.125301361083984
+								},
+								{
+									"x": 46.687198638916016,
+									"y": 34.715999603271484
+								},
+								{
+									"x": 49.864498138427734,
+									"y": 29.92840003967285
+								},
+								{
+									"x": 52.53379821777344,
+									"y": 24.978700637817383
+								},
+								{
+									"x": 54.70610046386719,
+									"y": 19.68320083618164
+								},
+								{
+									"x": 56.35960006713867,
+									"y": 14.247200012207031
+								},
+								{
+									"x": 57.50510025024414,
+									"y": 8.67063045501709
+								},
+								{ "x": 58.0, "y": 3.0 },
+								{ "x": 58.0, "y": -2.75 },
+								{
+									"x": 57.50510025024414,
+									"y": -8.372349739074707
+								},
+								{
+									"x": 56.35960006713867,
+									"y": -13.894800186157228
+								},
+								{
+									"x": 54.70610046386719,
+									"y": -19.384899139404297
+								},
+								{
+									"x": 52.53379821777344,
+									"y": -24.63719940185547
+								},
+								{
+									"x": 49.864498138427734,
+									"y": -29.662599563598633
+								},
+								{
+									"x": 46.687198638916016,
+									"y": -34.46099853515625
+								},
+								{
+									"x": 43.088401794433594,
+									"y": -38.81629943847656
+								},
+								{
+									"x": 39.05730056762695,
+									"y": -42.85810089111328
+								},
+								{ "x": 70.0, "y": -70.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe09e99396f661": {
+			"parent": "cafe5688fe4db6f8",
+			"name": "AreaDiscovered_Jet Hangar",
+			"factory": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 1.748466968536377,
+							"y": 10.362689971923828,
+							"z": -1.4449059963226318
+						}
+					}
+				},
+				"m_pTextLine": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_graduation.sweetmenutext?/map_areadiscovered_graduation_jet hangar.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "AD_GRADUATION_HANGAR"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "f7bddd05-4fe7-4259-ab3a-c9f581c7242e"
+				},
+				"AreasEntered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8e7495845e7a"],
+					"postInit": true
+				},
+				"Floor2Position": {
+					"type": "SEntityTemplateReference",
+					"value": "cafecaede83f492c",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe81dbf6cc3157": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Railings",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_railings.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": []
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafecdad9f68b8ac": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapLayerConfig_3",
+			"factory": "[modules:/zuimaplayerconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimaplayerconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaces": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeddcb070d9090"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe71d969921c35": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "_Scene_Mission_Polarbear_Module_005_SLICE_02",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf?/_scene_mission_polarbear_module_005.slice_02.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf?/_scene_mission_polarbear_module_005.slice_02.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_pMovieResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf].pc_swf",
+						"flag": "5F"
+					}
+				},
+				"m_sClassName": {
+					"type": "ZString",
+					"value": "_Scene_Mission_Polarbear_Module_005.SLICE_02"
+				}
+			}
+		},
+		"cafec4784db031ef": {
+			"parent": "cafeb8e22605a6aa",
+			"name": "StaticStairTrackerDown02",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerdown.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerdown.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 14.0,
+							"y": -17.0,
+							"z": 5.531425952911377
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe49815b2929ca": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapLayerConfig_0",
+			"factory": "[modules:/zuimaplayerconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimaplayerconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaces": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeb9bf005a52f2"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe158847796c31": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "_Scene_Mission_Polarbear_Module_005_SLICE_00",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf?/_scene_mission_polarbear_module_005.slice_00.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf?/_scene_mission_polarbear_module_005.slice_00.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_pMovieResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf].pc_swf",
+						"flag": "5F"
+					}
+				},
+				"m_sClassName": {
+					"type": "ZString",
+					"value": "_Scene_Mission_Polarbear_Module_005.SLICE_00"
+				}
+			}
+		},
+		"cafe87ea10a88cd8": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S2_FloorInside",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 7.199999809265137
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_floorinside.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -26.5, "y": 27.0 },
+								{ "x": -14.5, "y": 27.0 },
+								{ "x": -14.5, "y": 20.25 },
+								{ "x": 15.25, "y": 20.25 },
+								{ "x": 15.25, "y": 18.0 },
+								{ "x": -14.5, "y": 18.0 },
+								{ "x": -14.5, "y": -3.25 },
+								{ "x": 15.25, "y": -3.25 },
+								{ "x": 15.25, "y": 4.0 },
+								{ "x": -14.5, "y": 4.0 },
+								{ "x": -14.5, "y": 6.25 },
+								{ "x": 15.25, "y": 6.25 },
+								{ "x": 15.25, "y": 27.0 },
+								{ "x": 23.0, "y": 27.0 },
+								{ "x": 23.0, "y": -19.75 },
+								{ "x": 18.75, "y": -19.75 },
+								{ "x": 18.75, "y": -15.75 },
+								{ "x": -26.5, "y": -15.75 },
+								{ "x": -26.5, "y": -12.5 },
+								{ "x": -23.25, "y": -12.5 },
+								{ "x": -23.25, "y": -7.25 },
+								{ "x": -26.5, "y": -7.25 },
+								{ "x": -26.5, "y": 27.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe71f851b9f43d": {
+			"parent": "cafeaf1f72d49655",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 28.210599899291992,
+						"y": 10.375,
+						"z": 2.8840200901031494
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.02252200059592724,
+							"y": -0.633965015411377,
+							"z": 1.1994839906692505
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeaf1f72d49655",
+					"postInit": true
+				}
+			}
+		},
+		"cafed5c07c9d309c": {
+			"parent": "cafe278579284874",
+			"name": "StaticStairTrackerDown01",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerdown.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerdown.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 13.874159812927246,
+							"y": 22.0,
+							"z": 0.5819780230522156
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafed950260fadf8": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Stairs",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_stairsup.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": []
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe4d162eb1b5a0": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "VolumeBox_RenderSpace",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 1000.0, "y": 1000.0, "z": 2.0 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafef99da13a91fa": {
+			"parent": "cafefc55856ad0e4",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 6.81043004989624,
+						"y": 17.329099655151367,
+						"z": 1.9977099895477295
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -0.1888049989938736,
+							"y": 0.9312880039215088,
+							"z": 0.6489850282669067
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafefc55856ad0e4",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6d83365139b5": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S1_Limits",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 2.700000047683716
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_limits.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": []
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafeaf1f72d49655": {
+			"parent": "cafe5688fe4db6f8",
+			"name": "AreaDiscovered_Office",
+			"factory": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 3.4035210609436035,
+							"y": -9.469757080078123,
+							"z": 2.931283950805664
+						}
+					}
+				},
+				"m_pTextLine": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_graduation.sweetmenutext?/map_areadiscovered_graduation_office.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"AreasEntered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe71f851b9f43d"]
+				},
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "AD_GRADUATION_OFFICE"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "3f32c17b-47f3-4e40-a12f-26aa4a5982d2"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe509e188f0b42": {
+			"parent": "cafe0792b59a23f1",
+			"name": "StaticStairTrackerUp01",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 14.0,
+							"y": 21.75,
+							"z": 0.44063800573349
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafee8558bc3479c": {
+			"parent": "cafe0792b59a23f1",
+			"name": "StaticStairTrackerUp02",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 21.120080947875977,
+							"y": -9.5,
+							"z": 0.16171999275684357
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafeb9bf005a52f2": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapSpaceConfig_0",
+			"factory": "[modules:/zuimapspaceconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimapspaceconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aInclusions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1781e6a075f4"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe009108f2b75a": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S0_Stairs",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.800000011920929
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_stairsup.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": 19.75, "y": -14.5 },
+								{ "x": 22.5, "y": -14.5 },
+								{ "x": 22.5, "y": -8.0 },
+								{ "x": 19.75, "y": -8.0 },
+								{ "x": 19.75, "y": -14.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 12.75, "y": 23.75 },
+								{ "x": 15.25, "y": 23.75 },
+								{ "x": 15.25, "y": 20.25 },
+								{ "x": 12.75, "y": 20.25 },
+								{ "x": 12.75, "y": 23.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -23.0, "y": -12.75 },
+								{ "x": -20.5, "y": -12.75 },
+								{ "x": -20.5, "y": -7.5 },
+								{ "x": -23.0, "y": -7.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -23.0, "y": -7.5 },
+								{ "x": -23.0, "y": -12.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe5a8a91b6a7f3": {
+			"parent": "cafe41dba395216a",
+			"name": "MapContent_Facility_Hangar",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe912bcbf1b6da": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S1_SolidWalls",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 2.700000047683716
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_solidwall.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": 22.5, "y": -3.75 },
+								{ "x": 22.5, "y": -15.25 },
+								{ "x": 7.0, "y": -15.25 },
+								{ "x": 7.0, "y": -15.75 },
+								{ "x": 23.0, "y": -15.75 },
+								{ "x": 23.0, "y": 27.0 },
+								{ "x": 7.75, "y": 27.0 },
+								{ "x": 7.75, "y": 26.5 },
+								{ "x": 15.25, "y": 26.5 },
+								{ "x": 15.25, "y": 15.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 5.75, "y": -15.75 },
+								{ "x": 5.75, "y": -15.25 },
+								{ "x": -11.75, "y": -15.25 },
+								{ "x": -11.75, "y": -13.5 },
+								{ "x": -12.25, "y": -13.5 },
+								{ "x": -12.25, "y": -15.25 },
+								{ "x": -26.0, "y": -15.25 },
+								{ "x": -26.0, "y": 5.5 },
+								{ "x": -17.25, "y": 5.5 },
+								{ "x": -17.25, "y": 6.0 },
+								{ "x": -19.5, "y": 6.0 },
+								{ "x": -19.5, "y": 12.0 },
+								{ "x": -23.5, "y": 12.0 },
+								{ "x": -23.5, "y": 11.5 },
+								{ "x": -20.0, "y": 11.5 },
+								{ "x": -20.0, "y": 6.0 },
+								{ "x": -26.0, "y": 6.0 },
+								{ "x": -26.0, "y": 11.5 },
+								{ "x": -24.75, "y": 11.5 },
+								{ "x": -24.75, "y": 12.0 },
+								{ "x": -26.0, "y": 12.0 },
+								{ "x": -26.0, "y": 26.5 },
+								{ "x": -15.0, "y": 26.5 },
+								{ "x": -15.0, "y": 6.0 },
+								{ "x": -16.0, "y": 6.0 },
+								{ "x": -16.0, "y": 5.5 },
+								{ "x": -15.0, "y": 5.5 },
+								{ "x": -15.0, "y": -0.75 },
+								{ "x": -14.5, "y": -0.75 },
+								{ "x": -14.5, "y": 26.5 },
+								{ "x": -10.5, "y": 26.5 },
+								{ "x": -10.5, "y": 27.0 },
+								{ "x": -26.5, "y": 27.0 },
+								{ "x": -26.5, "y": -15.75 },
+								{ "x": 5.75, "y": -15.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -15.0, "y": -3.25 },
+								{ "x": -9.0, "y": -3.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -11.75, "y": -8.0 },
+								{ "x": -12.25, "y": -8.0 },
+								{ "x": -12.25, "y": -11.5 },
+								{ "x": -11.75, "y": -11.5 },
+								{ "x": -11.75, "y": -8.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -0.75, "y": -42.0 },
+								{ "x": 5.5, "y": -42.0 },
+								{ "x": 5.5, "y": -46.5 },
+								{ "x": -0.75, "y": -46.5 },
+								{ "x": -0.75, "y": -42.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.75, "y": 14.5 },
+								{ "x": 15.25, "y": 14.5 },
+								{ "x": 15.25, "y": 7.75 },
+								{ "x": 16.75, "y": 7.75 },
+								{ "x": 16.75, "y": 8.25 },
+								{ "x": 15.75, "y": 8.25 },
+								{ "x": 15.75, "y": 14.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.25, "y": 15.75 },
+								{ "x": 15.75, "y": 15.75 },
+								{ "x": 15.75, "y": 26.5 },
+								{ "x": 22.5, "y": 26.5 },
+								{ "x": 22.5, "y": 8.25 },
+								{ "x": 18.0, "y": 8.25 },
+								{ "x": 18.0, "y": 7.75 },
+								{ "x": 22.5, "y": 7.75 },
+								{ "x": 22.5, "y": -3.25 },
+								{ "x": 13.0, "y": -3.25 },
+								{ "x": 13.0, "y": -3.75 },
+								{ "x": 22.5, "y": -3.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -7.75, "y": -3.75 },
+								{ "x": -7.75, "y": -3.25 },
+								{ "x": 11.75, "y": -3.25 },
+								{ "x": 11.75, "y": -3.75 },
+								{ "x": -7.75, "y": -3.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -9.0, "y": -3.25 },
+								{ "x": -9.0, "y": -3.75 },
+								{ "x": -11.75, "y": -3.75 },
+								{ "x": -11.75, "y": -6.0 },
+								{ "x": -12.25, "y": -6.0 },
+								{ "x": -12.25, "y": -3.75 },
+								{ "x": -15.0, "y": -3.75 },
+								{ "x": -15.0, "y": -3.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -45.75, "y": -22.75 },
+								{ "x": -39.75, "y": -22.75 },
+								{ "x": -39.75, "y": -27.25 },
+								{ "x": -45.75, "y": -27.25 },
+								{ "x": -45.75, "y": -22.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe6f22e73d8c2f": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S1_Railings",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 2.700000047683716
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_railings.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": 19.25, "y": -7.5 },
+								{ "x": 19.75, "y": -7.5 },
+								{ "x": 19.75, "y": -15.25 },
+								{ "x": 19.25, "y": -15.25 },
+								{ "x": 19.25, "y": -7.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 12.5, "y": 23.75 },
+								{ "x": 12.0, "y": 23.75 },
+								{ "x": 12.0, "y": 17.0 },
+								{ "x": 12.5, "y": 17.0 },
+								{ "x": 12.5, "y": 23.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -23.0, "y": -12.5 },
+								{ "x": -23.0, "y": -6.0 },
+								{ "x": -23.5, "y": -6.0 },
+								{ "x": -23.5, "y": -12.5 },
+								{ "x": -23.0, "y": -12.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -20.0, "y": -6.0 },
+								{ "x": -20.5, "y": -6.0 },
+								{ "x": -20.5, "y": -15.25 },
+								{ "x": -20.0, "y": -15.25 },
+								{ "x": -20.0, "y": -6.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 12.0, "y": 17.0 },
+								{ "x": 12.5, "y": 17.0 },
+								{ "x": 12.5, "y": -0.75 },
+								{ "x": -14.5, "y": -0.75 },
+								{ "x": -14.5, "y": -0.25 },
+								{ "x": 12.0, "y": -0.25 },
+								{ "x": 12.0, "y": 17.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 12.5, "y": -18.25 },
+								{ "x": 18.75, "y": -18.25 },
+								{ "x": 18.75, "y": -15.5 },
+								{ "x": 19.25, "y": -15.5 },
+								{ "x": 19.25, "y": -18.75 },
+								{ "x": 12.5, "y": -18.75 },
+								{ "x": 12.5, "y": -18.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -26.5, "y": -15.75 },
+								{ "x": -26.0, "y": -15.75 },
+								{ "x": -26.0, "y": -25.25 },
+								{ "x": 22.5, "y": -25.25 },
+								{ "x": 22.5, "y": -15.75 },
+								{ "x": 23.0, "y": -15.75 },
+								{ "x": 23.0, "y": -25.75 },
+								{ "x": -26.5, "y": -25.75 },
+								{ "x": -26.5, "y": -15.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe9bcea6083a72": {
+			"parent": "cafe278579284874",
+			"name": "StaticStairTrackerUpDown",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerupdown.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerupdown.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -23.25,
+							"y": -9.25,
+							"z": 4.5980000495910645
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe774bf214da45": {
+			"parent": "cafe39b39d70dc41",
+			"name": "VolumeBox 2",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 21.31644058227539,
+							"y": 2.2055509090423584,
+							"z": 1.3726149797439575
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.428530216217041,
+						"y": 31.428699493408203,
+						"z": 3.6113998889923096
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe39b39d70dc41",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2f51e7d46e60": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Limits",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_limits.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": []
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe5fd779337c7d": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Floor_Outside",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_flooroutside.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -56.75, "y": 20.5 },
+								{ "x": -49.0, "y": 34.75 },
+								{ "x": -36.0, "y": 47.5 },
+								{ "x": -20.5, "y": 56.75 },
+								{ "x": -2.75, "y": 60.0 },
+								{ "x": 12.5, "y": 58.5 },
+								{ "x": 29.75, "y": 52.25 },
+								{ "x": 41.5, "y": 42.75 },
+								{ "x": 51.0, "y": 32.0 },
+								{ "x": 58.0, "y": 16.5 },
+								{ "x": 60.25, "y": -0.75 },
+								{ "x": 57.5, "y": -18.25 },
+								{ "x": 48.25, "y": -36.0 },
+								{ "x": 35.25, "y": -48.25 },
+								{ "x": 16.5, "y": -58.5 },
+								{ "x": 2.25, "y": -59.0 },
+								{ "x": -16.75, "y": -57.75 },
+								{ "x": -35.5, "y": -48.0 },
+								{ "x": -49.5, "y": -32.25 },
+								{ "x": -57.5, "y": -15.75 },
+								{ "x": -59.5, "y": 5.25 },
+								{ "x": -56.75, "y": 20.5 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafecafd03d07556": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S0_FloorInside",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.800000011920929
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_floorinside.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -26.5, "y": 27.0 },
+								{ "x": -7.0, "y": 27.0 },
+								{ "x": -7.0, "y": 26.5 },
+								{ "x": 7.5, "y": 26.5 },
+								{ "x": 7.5, "y": 27.0 },
+								{ "x": 8.5, "y": 27.0 },
+								{ "x": 8.5, "y": 26.5 },
+								{ "x": 9.75, "y": 26.5 },
+								{ "x": 9.75, "y": 27.0 },
+								{ "x": 23.0, "y": 27.0 },
+								{ "x": 23.0, "y": -25.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -0.75, "y": -42.0 },
+								{ "x": 5.5, "y": -42.0 },
+								{ "x": 5.5, "y": -46.5 },
+								{ "x": 3.75, "y": -46.5 },
+								{ "x": 3.75, "y": -46.0 },
+								{ "x": 2.5, "y": -46.0 },
+								{ "x": 2.5, "y": -46.5 },
+								{ "x": -0.75, "y": -46.5 },
+								{ "x": -0.75, "y": -42.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 23.0, "y": -25.75 },
+								{ "x": 11.5, "y": -25.75 },
+								{ "x": 11.5, "y": -25.25 },
+								{ "x": 9.25, "y": -25.25 },
+								{ "x": 9.25, "y": -25.75 },
+								{ "x": -17.75, "y": -25.75 },
+								{ "x": -17.75, "y": -25.25 },
+								{ "x": -19.25, "y": -25.25 },
+								{ "x": -19.25, "y": -25.75 },
+								{ "x": -26.5, "y": -25.75 },
+								{ "x": -26.5, "y": 14.75 },
+								{ "x": -26.0, "y": 14.75 },
+								{ "x": -26.0, "y": 20.25 },
+								{ "x": -26.5, "y": 20.25 },
+								{ "x": -26.5, "y": 27.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe57ea77f476ed": {
+			"parent": "cafe39b39d70dc41",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 1.9672900438308716,
+							"y": -15.88675022125244,
+							"z": 1.3726149797439575
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 37.98440170288086,
+						"y": 10.15149974822998,
+						"z": 3.6113998889923096
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe39b39d70dc41",
+					"postInit": true
+				}
+			}
+		},
+		"cafe48c494cf101b": {
+			"parent": "cafe5688fe4db6f8",
+			"name": "AreaDiscovered_Loading",
+			"factory": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -37.69316864013672,
+							"y": -3.636863946914673,
+							"z": -1.4693139791488647
+						}
+					}
+				},
+				"m_pTextLine": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_graduation.sweetmenutext?/map_areadiscovered_graduation_loading.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "AD_GRADUATION_LOADING"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "8ace3469-c8ec-4a24-8afe-e5b883c6da02"
+				},
+				"AreasEntered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe67c806035db8"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5fd9482b2613": {
+			"parent": "cafe5ee02d7cfe84",
+			"name": "_scene_mission_polarbear_module_005",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/menumap.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/menumap.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pMetaDataResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/scenes/missions/thefacility/_scene_mission_polarbear_module_005.worldmapmetadata.json].pc_json",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"cafe5ee02d7cfe84": {
+			"parent": "cafe41dba395216a",
+			"name": "MenuMapSetup_Facility_Hangar",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"propertyAliases": {
+				"m_aProviders": [
+					{
+						"originalProperty": "m_aProviders",
+						"originalEntity": "cafe5fd9482b2613"
+					},
+					{
+						"originalProperty": "m_aProviders",
+						"originalEntity": "cafe92b452066f1d"
+					}
+				],
+				"m_pSatelliteMap": [
+					{
+						"originalProperty": "m_pSatelliteMap",
+						"originalEntity": "cafe5fd9482b2613"
+					},
+					{
+						"originalProperty": "m_pSatelliteMap",
+						"originalEntity": "cafe92b452066f1d"
+					}
+				]
+			}
+		},
+		"cafe5ea508c56dd9": {
+			"parent": "cafe5688fe4db6f8",
+			"name": "AreaDiscovered_WarRoom",
+			"factory": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -20.137269973754883,
+							"y": 19.127729415893555,
+							"z": 3.9431040287017822
+						}
+					}
+				},
+				"m_pTextLine": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_graduation.sweetmenutext?/map_areadiscovered_graduation_warroom.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "AD_GRADUATION_WAR"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "d67bb6b8-eb2c-481f-89e5-f84c9a3792b6"
+				},
+				"AreasEntered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1a29599f527a"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeddcb070d9090": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapSpaceConfig_3",
+			"factory": "[modules:/zuimapspaceconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimapspaceconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aInclusions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeeb2a2c3fb842"]
+				},
+				"m_aForceIncludes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb0eaae53c504",
+						"cafe18bb78291d86",
+						"cafeb667dc1e2c45"
+					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb0eaae53c504": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S0_SolidWalls_Surroundings",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.8000001907348633
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_solidwall.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -33.75, "y": -24.75 },
+								{ "x": -26.5, "y": -24.75 },
+								{ "x": -26.5, "y": -25.25 },
+								{ "x": -33.75, "y": -25.25 },
+								{ "x": -33.75, "y": -24.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -40.25, "y": -23.25 },
+								{ "x": -43.0, "y": -23.25 },
+								{ "x": -43.0, "y": -22.75 },
+								{ "x": -39.75, "y": -22.75 },
+								{ "x": -39.75, "y": -27.5 },
+								{ "x": -46.0, "y": -27.5 },
+								{ "x": -46.0, "y": -25.25 },
+								{ "x": -52.0, "y": -25.25 },
+								{ "x": -52.25, "y": -24.75 },
+								{ "x": -46.0, "y": -24.75 },
+								{ "x": -46.0, "y": -22.75 },
+								{ "x": -44.0, "y": -22.75 },
+								{ "x": -44.0, "y": -23.25 },
+								{ "x": -45.5, "y": -23.25 },
+								{ "x": -45.5, "y": -27.0 },
+								{ "x": -40.25, "y": -27.0 },
+								{ "x": -40.25, "y": -23.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 24.75, "y": -29.0 },
+								{ "x": 12.25, "y": -29.0 },
+								{ "x": 12.25, "y": -29.5 },
+								{ "x": 24.75, "y": -29.5 },
+								{ "x": 24.75, "y": -29.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 8.5, "y": -28.75 },
+								{ "x": 2.25, "y": -28.75 },
+								{ "x": 2.25, "y": -29.25 },
+								{ "x": 8.5, "y": -29.25 },
+								{ "x": 8.5, "y": -28.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -1.5, "y": -28.75 },
+								{ "x": -7.75, "y": -28.75 },
+								{ "x": -7.75, "y": -29.25 },
+								{ "x": -1.5, "y": -29.25 },
+								{ "x": -1.5, "y": -28.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -9.5, "y": -28.75 },
+								{ "x": -17.75, "y": -28.75 },
+								{ "x": -17.75, "y": -29.25 },
+								{ "x": -9.5, "y": -29.25 },
+								{ "x": -9.5, "y": -28.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -19.5, "y": -28.75 },
+								{ "x": -25.75, "y": -28.75 },
+								{ "x": -25.75, "y": -29.25 },
+								{ "x": -19.5, "y": -29.25 },
+								{ "x": -19.5, "y": -28.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 32.75, "y": -47.75 },
+								{ "x": 33.25, "y": -47.25 },
+								{ "x": 33.25, "y": 26.5 },
+								{ "x": 47.0, "y": 26.5 },
+								{ "x": 51.25, "y": 27.5 },
+								{ "x": 51.0, "y": 28.0 },
+								{ "x": 47.0, "y": 27.0 },
+								{ "x": 32.75, "y": 27.0 },
+								{ "x": 32.75, "y": -8.0 },
+								{ "x": 27.0, "y": -8.0 },
+								{ "x": 27.0, "y": -8.5 },
+								{ "x": 32.75, "y": -8.5 },
+								{ "x": 32.75, "y": -19.25 },
+								{ "x": 23.0, "y": -19.25 },
+								{ "x": 23.0, "y": -19.75 },
+								{ "x": 32.75, "y": -19.75 },
+								{ "x": 32.75, "y": -47.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 22.0, "y": -53.5 },
+								{ "x": 19.75, "y": -42.75 },
+								{ "x": 13.5, "y": -43.75 },
+								{ "x": 5.5, "y": -43.75 },
+								{ "x": 5.5, "y": -44.25 },
+								{ "x": 13.5, "y": -44.25 },
+								{
+									"x": 19.332799911499023,
+									"y": -43.319000244140625
+								},
+								{ "x": 21.5, "y": -53.75 },
+								{ "x": 22.0, "y": -53.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -7.25, "y": -43.75 },
+								{ "x": -7.25, "y": -44.25 },
+								{ "x": -37.25, "y": -44.25 },
+								{ "x": -37.75, "y": -43.75 },
+								{ "x": -7.25, "y": -43.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 25.0, "y": -8.0 },
+								{ "x": 25.0, "y": -8.5 },
+								{ "x": 23.0, "y": -8.5 },
+								{ "x": 23.0, "y": -8.0 },
+								{ "x": 25.0, "y": -8.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eMarkerExportMode": {
+					"type": "EMarkerInclusionMode",
+					"value": "MIM_DEFAULT"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafeb667dc1e2c45": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S0_Outside",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.8000001907348633
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_flooroutside.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": []
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eMarkerExportMode": {
+					"type": "EMarkerInclusionMode",
+					"value": "MIM_DEFAULT"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe1a267d48d8ba": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Slice_Facility_Hangar_1",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 2.700000047683716
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 300.0, "y": 300.0, "z": 4.5 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe1781e6a075f4": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Slice_Facility_Hangar_0",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.800000011920929
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 300.0, "y": 300.0, "z": 2.75 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe41dba395216a": {
+			"parent": "fffffffffffffffe",
+			"name": "Map",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee0377049fc10": {
+			"parent": "cafeb8e22605a6aa",
+			"name": "StaticStairTrackerDown01",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerdown.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerdown.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -24.75,
+							"y": -8.5,
+							"z": 5.131353855133057
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe53f9f771034f": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S1_FloorInside",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 2.700000047683716
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_floorinside.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -26.5, "y": 27.0 },
+								{ "x": -14.5, "y": 27.0 },
+								{ "x": -14.5, "y": -0.5 },
+								{ "x": 12.25, "y": -0.5 },
+								{ "x": 12.25, "y": 17.0 },
+								{ "x": 15.25, "y": 17.0 },
+								{ "x": 15.25, "y": 27.0 },
+								{ "x": 23.0, "y": 27.0 },
+								{ "x": 23.0, "y": -25.75 },
+								{ "x": -26.5, "y": -25.75 },
+								{ "x": -26.5, "y": 27.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe628bc4f64b14": {
+			"parent": "cafe5a8a91b6a7f3",
+			"name": "MapNorthIndicatorTracker",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/mapnorthindicatortracker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/mapnorthindicatortracker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 3.7721920013427734,
+							"y": 20.84458923339844,
+							"z": 2.69848895072937
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe15e7329c05be": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Rock",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_rocks.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe18bb78291d86": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S0_SolidCurtains",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.8000001907348633
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_solidwall.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -43.0, "y": 23.25 },
+								{ "x": -37.25, "y": 32.0 },
+								{ "x": -29.5, "y": 39.25 },
+								{ "x": -20.75, "y": 44.5 },
+								{ "x": -11.0, "y": 47.75 },
+								{ "x": -0.75, "y": 49.0 },
+								{ "x": 9.75, "y": 47.75 },
+								{ "x": 19.25, "y": 44.5 },
+								{ "x": 28.25, "y": 39.25 },
+								{ "x": 36.0, "y": 31.75 },
+								{ "x": 41.75, "y": 23.25 },
+								{ "x": 45.75, "y": 13.75 },
+								{ "x": 47.25, "y": 3.5 },
+								{ "x": 46.75, "y": -6.75 },
+								{ "x": 44.0, "y": -16.75 },
+								{ "x": 45.0, "y": -17.0 },
+								{ "x": 47.75, "y": -7.0 },
+								{ "x": 48.25, "y": 3.5 },
+								{ "x": 46.75, "y": 14.0 },
+								{ "x": 42.75, "y": 23.75 },
+								{ "x": 36.75, "y": 32.5 },
+								{ "x": 29.0, "y": 40.0 },
+								{ "x": 19.75, "y": 45.5 },
+								{ "x": 10.0, "y": 48.75 },
+								{ "x": -0.75, "y": 50.0 },
+								{ "x": -11.25, "y": 48.75 },
+								{ "x": -21.25, "y": 45.5 },
+								{ "x": -30.25, "y": 40.0 },
+								{ "x": -38.25, "y": 32.5 },
+								{ "x": -44.0, "y": 23.75 },
+								{ "x": -48.0, "y": 14.0 },
+								{ "x": -49.75, "y": 2.75 },
+								{ "x": -49.25, "y": -7.0 },
+								{ "x": -46.25, "y": -16.75 },
+								{ "x": -45.25, "y": -16.5 },
+								{ "x": -48.25, "y": -6.75 },
+								{ "x": -48.75, "y": 2.75 },
+								{ "x": -47.0, "y": 13.75 },
+								{ "x": -43.0, "y": 23.25 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_eMarkerExportMode": {
+					"type": "EMarkerInclusionMode",
+					"value": "MIM_DEFAULT"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafefafcd65d7681": {
+			"parent": "cafe278579284874",
+			"name": "StaticStairTrackerUp01",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/staticstairtrackerup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 17.25, "y": -17.0, "z": 3.25 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafeb8e22605a6aa": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Icons_Slice2",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe1a29599f527a": {
+			"parent": "cafe5ea508c56dd9",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0867919996380806,
+							"y": -0.020437000319361687,
+							"z": 0.2939459979534149
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 9.906330108642578,
+						"y": 12.88860034942627,
+						"z": 3.6113998889923096
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5ea508c56dd9"
+				}
+			}
+		},
+		"cafe26c6744d7fd4": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapLayerConfig_1",
+			"factory": "[modules:/zuimaplayerconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimaplayerconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaces": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe67eeee1da9c9"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe67c806035db8": {
+			"parent": "cafe48c494cf101b",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.027747999876737595,
+							"y": 2.6251180171966553,
+							"z": 0.9082880020141602
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 19.46380043029785,
+						"y": 37.688499450683594,
+						"z": 3.5489799976348877
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe48c494cf101b"
+				}
+			}
+		},
+		"cafe67eeee1da9c9": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapSpaceConfig_1",
+			"factory": "[modules:/zuimapspaceconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimapspaceconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aInclusions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1a267d48d8ba"]
+				},
+				"m_aForceIncludes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb667dc1e2c45",
+						"cafe18bb78291d86",
+						"cafeb0eaae53c504"
+					]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe271dde410858": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "_Scene_Mission_Polarbear_Module_005_SLICE_01",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf?/_scene_mission_polarbear_module_005.slice_01.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf?/_scene_mission_polarbear_module_005.slice_01.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_pMovieResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf].pc_swf",
+						"flag": "5F"
+					}
+				},
+				"m_sClassName": {
+					"type": "ZString",
+					"value": "_Scene_Mission_Polarbear_Module_005.SLICE_01"
+				}
+			}
+		},
+		"cafe7f4e417485aa": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "VolumeBox_CursorSpace",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 130.0, "y": 130.0, "z": 2.0 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe8dbe45a96ad0": {
+			"parent": "cafeb638c1044b2d",
+			"name": "LorenzoFocus_Slice_3",
+			"factory": "[modules:/zeditorfocusentity.class].pc_entitytype",
+			"blueprint": "[modules:/zeditorfocusentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 10.272600173950195
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 300.0,
+						"y": 300.0,
+						"z": 2.171989917755127
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe1f72b692f0de": {
+			"parent": "cafe39b39d70dc41",
+			"name": "VolumeBox 3",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -19.92956924438477,
+							"y": 5.520349025726318,
+							"z": 1.3726149797439575
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 9.236000061035156,
+						"y": 31.428699493408203,
+						"z": 3.6113998889923096
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe39b39d70dc41",
+					"postInit": true
+				}
+			}
+		},
+		"cafee55fec940846": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Map_SATView",
+			"factory": "[modules:/zuimap.class].pc_entitytype",
+			"blueprint": "[modules:/zuimap.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaceProviders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1ab0a9f733f2"]
+				},
+				"m_sExportMapName": {
+					"type": "ZString",
+					"value": "Facility_Hangar_SAT"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe13638759bbe9": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Map_1",
+			"factory": "[modules:/zuimap.class].pc_entitytype",
+			"blueprint": "[modules:/zuimap.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaceProviders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafee55fec940846", "cafe26c6744d7fd4"]
+				},
+				"m_sExportMapName": {
+					"type": "ZString",
+					"value": "SLICE_01"
+				},
+				"m_pSvgMap": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe271dde410858"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafef8808faa4197": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Map_0",
+			"factory": "[modules:/zuimap.class].pc_entitytype",
+			"blueprint": "[modules:/zuimap.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaceProviders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafee55fec940846", "cafe49815b2929ca"]
+				},
+				"m_sExportMapName": {
+					"type": "ZString",
+					"value": "SLICE_00"
+				},
+				"m_pSvgMap": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe158847796c31"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe95de2e61dd9d": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Map_3",
+			"factory": "[modules:/zuimap.class].pc_entitytype",
+			"blueprint": "[modules:/zuimap.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaceProviders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafee55fec940846", "cafecdad9f68b8ac"]
+				},
+				"m_sExportMapName": {
+					"type": "ZString",
+					"value": "SLICE_03"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				},
+				"m_pSvgMap": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee7fc70031d49",
+					"postInit": true
+				}
+			}
+		},
+		"cafed57b6fac6bc2": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapSpaceConfig_2",
+			"factory": "[modules:/zuimapspaceconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimapspaceconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aInclusions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5c0314f11584"]
+				},
+				"m_aForceIncludes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb0eaae53c504",
+						"cafe18bb78291d86",
+						"cafeb667dc1e2c45"
+					]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafefc55856ad0e4": {
+			"parent": "cafe5688fe4db6f8",
+			"name": "AreaDiscovered_RadioRoom",
+			"factory": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 19.144969940185547,
+							"y": 16.754039764404297,
+							"z": 2.9314019680023193
+						}
+					}
+				},
+				"m_pTextLine": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_graduation.sweetmenutext?/map_areadiscovered_graduation_radioroom.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"AreasEntered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafef99da13a91fa"]
+				},
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "AD_GRADUATION_RADIO"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "9eb278ef-573d-46a2-8791-ffe2679a971e"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe0f2acb9432f7": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S0_Limits",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.800000011920929
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_limits.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": []
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe0785cb1428fe": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S2_Railings",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 7.199999809265137
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_railings.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -23.5, "y": -12.5 },
+								{ "x": -23.5, "y": -7.25 },
+								{ "x": -23.0, "y": -7.25 },
+								{ "x": -23.0, "y": -12.5 },
+								{ "x": -23.5, "y": -12.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 19.25, "y": -18.25 },
+								{ "x": 12.5, "y": -18.25 },
+								{ "x": 12.5, "y": -18.75 },
+								{ "x": 18.75, "y": -18.75 },
+								{ "x": 18.75, "y": -19.75 },
+								{ "x": 23.0, "y": -19.75 },
+								{ "x": 23.0, "y": 23.25 },
+								{ "x": 22.5, "y": 23.25 },
+								{ "x": 22.5, "y": -19.25 },
+								{ "x": 19.25, "y": -19.25 },
+								{ "x": 19.25, "y": -18.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -19.75, "y": -15.25 },
+								{ "x": 19.25, "y": -15.25 },
+								{ "x": 19.25, "y": -15.75 },
+								{ "x": -19.75, "y": -15.75 },
+								{ "x": -19.75, "y": -15.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.25, "y": 6.5 },
+								{ "x": -14.5, "y": 6.5 },
+								{ "x": -14.5, "y": 6.0 },
+								{ "x": 15.25, "y": 6.0 },
+								{ "x": 15.25, "y": 6.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.25, "y": 4.25 },
+								{ "x": -14.5, "y": 4.25 },
+								{ "x": -14.5, "y": 3.75 },
+								{ "x": 15.25, "y": 3.75 },
+								{ "x": 15.25, "y": 4.25 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.25, "y": 17.75 },
+								{ "x": 15.25, "y": 18.25 },
+								{ "x": -14.5, "y": 18.25 },
+								{ "x": -14.5, "y": 17.75 },
+								{ "x": 15.25, "y": 17.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.25, "y": 20.5 },
+								{ "x": 15.25, "y": 20.0 },
+								{ "x": -14.5, "y": 20.0 },
+								{ "x": -14.5, "y": 20.5 },
+								{ "x": 15.25, "y": 20.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -15.0, "y": 27.0 },
+								{ "x": -15.0, "y": 26.5 },
+								{ "x": -26.0, "y": 26.5 },
+								{ "x": -26.0, "y": -6.75 },
+								{ "x": -26.5, "y": -6.75 },
+								{ "x": -26.5, "y": 27.0 },
+								{ "x": -15.0, "y": 27.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 22.5, "y": -19.75 },
+								{ "x": 23.0, "y": -19.75 },
+								{ "x": 23.0, "y": -25.75 },
+								{ "x": -26.5, "y": -25.75 },
+								{ "x": -26.5, "y": -15.75 },
+								{ "x": -26.0, "y": -15.75 },
+								{ "x": -26.0, "y": -25.25 },
+								{ "x": 22.5, "y": -25.25 },
+								{ "x": 22.5, "y": -19.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.75, "y": 27.0 },
+								{ "x": 15.75, "y": 26.5 },
+								{ "x": 23.0, "y": 26.5 },
+								{ "x": 23.0, "y": 27.0 },
+								{ "x": 15.75, "y": 27.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe8969abcb562e": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S0_Railings",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.800000011920929
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_railings.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": 15.75, "y": 1.75 },
+								{ "x": 15.25, "y": 1.75 },
+								{ "x": 15.25, "y": -3.25 },
+								{ "x": 15.75, "y": -3.25 },
+								{ "x": 15.75, "y": 1.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 19.75, "y": -7.5 },
+								{ "x": 19.25, "y": -7.5 },
+								{ "x": 19.25, "y": -14.5 },
+								{ "x": 19.75, "y": -14.5 },
+								{ "x": 19.75, "y": -7.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 12.25, "y": 23.75 },
+								{ "x": 12.75, "y": 23.75 },
+								{ "x": 12.75, "y": 20.25 },
+								{ "x": 15.5, "y": 20.25 },
+								{ "x": 15.5, "y": 19.75 },
+								{ "x": 12.25, "y": 19.75 },
+								{ "x": 12.25, "y": 23.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe8e7495845e7a": {
+			"parent": "cafe09e99396f661",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 23.927799224853516,
+						"y": 26.57360076904297,
+						"z": 3.734050035476685
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -1.6723190546035769,
+							"y": 2.5553009510040283,
+							"z": 1.1004940271377563
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe09e99396f661"
+				}
+			}
+		},
+		"cafecaede83f492c": {
+			"parent": "cafe09e99396f661",
+			"name": "Spatial",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe09e99396f661"
+				}
+			}
+		},
+		"cafe9ccc3ef3e0e9": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "Map_2",
+			"factory": "[modules:/zuimap.class].pc_entitytype",
+			"blueprint": "[modules:/zuimap.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_aSpaceProviders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafee55fec940846", "cafe951abd14a7eb"]
+				},
+				"m_sExportMapName": {
+					"type": "ZString",
+					"value": "SLICE_02"
+				},
+				"m_pSvgMap": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe71d969921c35"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe14fa43dbe42b": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "MapConfig_PolarBear_Hangar",
+			"factory": "[modules:/zuimapconfig.class].pc_entitytype",
+			"blueprint": "[modules:/zuimapconfig.class].pc_entityblueprint",
+			"properties": {
+				"m_aProviders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef8808faa4197",
+						"cafe13638759bbe9",
+						"cafe9ccc3ef3e0e9",
+						"cafe95de2e61dd9d"
+					]
+				},
+				"m_pNavigationalBoundsOverride": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7f4e417485aa"
+				},
+				"m_pSatelliteMap": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee55fec940846"
+				},
+				"m_bSetAsActive": { "type": "bool", "value": true }
+			}
+		},
+		"cafee7fc70031d49": {
+			"parent": "cafeeee2da6cecfd",
+			"name": "_Scene_Mission_Polarbear_Module_005_SLICE_03",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf?/_scene_mission_polarbear_module_005.slice_03.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf?/_scene_mission_polarbear_module_005.slice_03.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_pMovieResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/scenes/missions/thefacility/maps/_scene_mission_polarbear_module_005/_scene_mission_polarbear_module_005.swf].pc_swf",
+						"flag": "5F"
+					}
+				},
+				"m_sClassName": {
+					"type": "ZString",
+					"value": "_Scene_Mission_Polarbear_Module_005.SLICE_03"
+				}
+			}
+		},
+		"cafe39b39d70dc41": {
+			"parent": "cafe5688fe4db6f8",
+			"name": "AreaDiscovered_Roof",
+			"factory": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -1.459480047225952,
+							"y": 5.268660068511963,
+							"z": 7.512270927429199
+						}
+					}
+				},
+				"m_pTextLine": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_graduation.sweetmenutext?/map_areadiscovered_graduation_roof.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"AreasEntered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe57ea77f476ed",
+						"cafe774bf214da45",
+						"cafe1f72b692f0de"
+					]
+				},
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "AD_GRADUATION_ROOF"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "dbe35df5-eee2-4fa3-a2e8-8851fa3252fd"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe505e37cf79ef": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Cliffs",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_black.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": 475.0, "y": 450.0 },
+								{ "x": 0.0, "y": 450.0 },
+								{ "x": 0.0, "y": 67.25 },
+								{ "x": 1.5, "y": 67.25 },
+								{ "x": 1.5, "y": 61.25 },
+								{ "x": 3.3317599296569824, "y": 61.25 },
+								{
+									"x": 3.3317599296569824,
+									"y": 59.79610061645508
+								},
+								{
+									"x": 4.8407697677612305,
+									"y": 59.79610061645508
+								},
+								{
+									"x": 4.8407697677612305,
+									"y": 61.304100036621094
+								},
+								{
+									"x": 11.31760025024414,
+									"y": 60.48600006103515
+								},
+								{
+									"x": 10.94219970703125,
+									"y": 58.984901428222656
+								},
+								{
+									"x": 12.40310001373291,
+									"y": 58.57899856567383
+								},
+								{
+									"x": 12.82859992980957,
+									"y": 60.08250045776367
+								},
+								{
+									"x": 19.050199508666992,
+									"y": 58.399600982666016
+								},
+								{
+									"x": 18.66390037536621,
+									"y": 56.92290115356445
+								},
+								{
+									"x": 20.13629913330078,
+									"y": 56.510799407958984
+								},
+								{
+									"x": 20.527000427246097,
+									"y": 58.00469970703125
+								},
+								{
+									"x": 26.549699783325195,
+									"y": 55.49769973754883
+								},
+								{
+									"x": 25.794200897216797,
+									"y": 54.20130157470703
+								},
+								{
+									"x": 27.137800216674805,
+									"y": 53.41569900512695
+								},
+								{
+									"x": 27.8976993560791,
+									"y": 54.73360061645508
+								},
+								{
+									"x": 33.497100830078125,
+									"y": 51.50490188598633
+								},
+								{
+									"x": 32.6968994140625,
+									"y": 50.199100494384766
+								},
+								{
+									"x": 34.043800354003906,
+									"y": 49.41299819946289
+								},
+								{
+									"x": 34.81480026245117,
+									"y": 50.72980117797851
+								},
+								{
+									"x": 39.951900482177734,
+									"y": 46.7593994140625
+								},
+								{
+									"x": 38.910301208496094,
+									"y": 45.6885986328125
+								},
+								{
+									"x": 39.993499755859375,
+									"y": 44.59389877319336
+								},
+								{
+									"x": 41.0802001953125,
+									"y": 45.68889999389648
+								},
+								{
+									"x": 45.63909912109375,
+									"y": 41.11709976196289
+								},
+								{
+									"x": 44.54010009765625,
+									"y": 40.04819869995117
+								},
+								{
+									"x": 45.652000427246094,
+									"y": 38.9536018371582
+								},
+								{
+									"x": 46.73379898071289,
+									"y": 40.026798248291016
+								},
+								{
+									"x": 50.70050048828125,
+									"y": 34.829898834228516
+								},
+								{
+									"x": 49.365501403808594,
+									"y": 34.09429931640625
+								},
+								{
+									"x": 50.15560150146485,
+									"y": 32.74570083618164
+								},
+								{
+									"x": 51.456600189208984,
+									"y": 33.522098541259766
+								},
+								{
+									"x": 54.691898345947266,
+									"y": 27.930099487304688
+								},
+								{
+									"x": 53.3213005065918,
+									"y": 27.19849967956543
+								},
+								{
+									"x": 54.14550018310547,
+									"y": 25.829099655151367
+								},
+								{
+									"x": 55.46760177612305,
+									"y": 26.61039924621582
+								},
+								{
+									"x": 57.90769958496094,
+									"y": 20.59910011291504
+								},
+								{
+									"x": 56.471099853515625,
+									"y": 20.184499740600582
+								},
+								{
+									"x": 56.874000549316406,
+									"y": 18.68950080871582
+								},
+								{
+									"x": 58.345699310302734,
+									"y": 19.09830093383789
+								},
+								{
+									"x": 60.024898529052734,
+									"y": 12.846599578857422
+								},
+								{
+									"x": 58.547401428222656,
+									"y": 12.455300331115724
+								},
+								{
+									"x": 58.93280029296875,
+									"y": 10.977899551391602
+								},
+								{
+									"x": 60.43370056152344,
+									"y": 11.380800247192385
+								},
+								{
+									"x": 61.260101318359375,
+									"y": 4.8992600440979
+								},
+								{
+									"x": 59.73189926147461,
+									"y": 4.8992600440979
+								},
+								{
+									"x": 59.73189926147461,
+									"y": 3.3667399883270264
+								},
+								{ "x": 61.25, "y": 3.3667399883270264 },
+								{ "x": 61.25, "y": 1.5 },
+								{ "x": 67.25, "y": 1.5 },
+								{ "x": 67.25, "y": 0.0 },
+								{ "x": 475.0, "y": 0.0 },
+								{ "x": 475.0, "y": 450.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 475.0, "y": -450.0 },
+								{ "x": 475.0, "y": 0.25 },
+								{ "x": 67.25, "y": 0.25 },
+								{ "x": 67.25, "y": -1.25 },
+								{ "x": 61.25, "y": -1.25 },
+								{ "x": 61.25, "y": -3.0978500843048096 },
+								{
+									"x": 59.73189926147461,
+									"y": -3.0978500843048096
+								},
+								{
+									"x": 59.73189926147461,
+									"y": -4.619949817657471
+								},
+								{
+									"x": 61.260101318359375,
+									"y": -4.619949817657471
+								},
+								{
+									"x": 60.36370086669922,
+									"y": -11.081500053405762
+								},
+								{
+									"x": 58.93659973144531,
+									"y": -10.702099800109863
+								},
+								{
+									"x": 58.53609848022461,
+									"y": -12.149100303649902
+								},
+								{
+									"x": 60.04819869995117,
+									"y": -12.589699745178224
+								},
+								{
+									"x": 58.36069869995117,
+									"y": -18.82200050354004
+								},
+								{
+									"x": 56.86640167236328,
+									"y": -18.42449951171875
+								},
+								{
+									"x": 56.4734001159668,
+									"y": -19.886999130249023
+								},
+								{
+									"x": 57.982398986816406,
+									"y": -20.28820037841797
+								},
+								{
+									"x": 55.47169876098633,
+									"y": -26.344999313354492
+								},
+								{
+									"x": 54.087799072265625,
+									"y": -25.59779930114746
+								},
+								{
+									"x": 53.362701416015625,
+									"y": -26.860200881958008
+								},
+								{
+									"x": 54.70610046386719,
+									"y": -27.64419937133789
+								},
+								{
+									"x": 51.47740173339844,
+									"y": -33.2421989440918
+								},
+								{
+									"x": 50.140098571777344,
+									"y": -32.47719955444336
+								},
+								{
+									"x": 49.354000091552734,
+									"y": -33.77899932861328
+								},
+								{
+									"x": 50.68880081176758,
+									"y": -34.593101501464844
+								},
+								{
+									"x": 46.72380065917969,
+									"y": -39.74769973754883
+								},
+								{
+									"x": 45.642799377441406,
+									"y": -38.66749954223633
+								},
+								{
+									"x": 44.55099868774414,
+									"y": -39.734100341796875
+								},
+								{
+									"x": 45.66180038452149,
+									"y": -40.84479904174805
+								},
+								{
+									"x": 41.08549880981445,
+									"y": -45.41859817504883
+								},
+								{
+									"x": 39.99649810791016,
+									"y": -44.29510116577149
+								},
+								{
+									"x": 38.90779876708984,
+									"y": -45.38059997558594
+								},
+								{
+									"x": 39.999698638916016,
+									"y": -46.48820114135742
+								},
+								{
+									"x": 34.79090118408203,
+									"y": -50.47370147705078
+								},
+								{
+									"x": 34.04819869995117,
+									"y": -49.12149810791016
+								},
+								{
+									"x": 32.7046012878418,
+									"y": -49.89849853515625
+								},
+								{
+									"x": 33.49869918823242,
+									"y": -51.22919845581055
+								},
+								{
+									"x": 27.88010025024414,
+									"y": -54.45709991455078
+								},
+								{
+									"x": 27.1289005279541,
+									"y": -53.13130187988281
+								},
+								{
+									"x": 25.790199279785156,
+									"y": -53.879600524902344
+								},
+								{
+									"x": 26.57150077819824,
+									"y": -55.20610046386719
+								},
+								{
+									"x": 20.517900466918945,
+									"y": -57.73619842529297
+								},
+								{
+									"x": 20.136499404907227,
+									"y": -56.21730041503906
+								},
+								{
+									"x": 18.631200790405273,
+									"y": -56.625999450683594
+								},
+								{
+									"x": 18.999000549316406,
+									"y": -58.144901275634766
+								},
+								{
+									"x": 12.82800006866455,
+									"y": -59.779598236083984
+								},
+								{
+									"x": 12.439800262451172,
+									"y": -58.31520080566406
+								},
+								{
+									"x": 10.91409969329834,
+									"y": -58.68980026245117
+								},
+								{
+									"x": 11.322699546813965,
+									"y": -60.1609992980957
+								},
+								{
+									"x": 4.852059841156006,
+									"y": -60.95790100097656
+								},
+								{
+									"x": 4.852059841156006,
+									"y": -59.493499755859375
+								},
+								{
+									"x": 3.3317599296569824,
+									"y": -59.493499755859375
+								},
+								{ "x": 3.3317599296569824, "y": -61.0 },
+								{ "x": 1.5, "y": -61.0 },
+								{ "x": 1.5, "y": -67.0 },
+								{ "x": 0.0, "y": -67.0 },
+								{ "x": 0.0, "y": -450.0 },
+								{ "x": 475.0, "y": -450.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -475.0, "y": -450.0 },
+								{ "x": 0.25, "y": -450.0 },
+								{ "x": 0.25, "y": -67.0 },
+								{ "x": -1.25, "y": -67.0 },
+								{ "x": -1.25, "y": -61.0 },
+								{ "x": -3.154510021209717, "y": -61.0 },
+								{
+									"x": -3.154510021209717,
+									"y": -59.493499755859375
+								},
+								{
+									"x": -4.6561598777771,
+									"y": -59.493499755859375
+								},
+								{
+									"x": -4.6561598777771,
+									"y": -60.95790100097656
+								},
+								{
+									"x": -11.142000198364258,
+									"y": -60.143699645996094
+								},
+								{
+									"x": -10.744799613952637,
+									"y": -58.69779968261719
+								},
+								{
+									"x": -12.23040008544922,
+									"y": -58.32440185546875
+								},
+								{
+									"x": -12.659299850463867,
+									"y": -59.770301818847656
+								},
+								{
+									"x": -18.86400032043457,
+									"y": -58.13690185546875
+								},
+								{
+									"x": -18.45840072631836,
+									"y": -56.62480163574219
+								},
+								{
+									"x": -19.95549964904785,
+									"y": -56.219200134277344
+								},
+								{
+									"x": -20.356000900268555,
+									"y": -57.68629837036133
+								},
+								{
+									"x": -26.37430000305176,
+									"y": -55.222801208496094
+								},
+								{
+									"x": -25.603200912475582,
+									"y": -53.88100051879883
+								},
+								{
+									"x": -26.930099487304688,
+									"y": -53.119998931884766
+								},
+								{
+									"x": -27.706100463867188,
+									"y": -54.466800689697266
+								},
+								{
+									"x": -33.291900634765625,
+									"y": -51.217498779296875
+								},
+								{
+									"x": -32.485801696777344,
+									"y": -49.875701904296875
+								},
+								{
+									"x": -33.84260177612305,
+									"y": -49.10960006713867
+								},
+								{
+									"x": -34.63370132446289,
+									"y": -50.4213981628418
+								},
+								{
+									"x": -39.807498931884766,
+									"y": -46.482200622558594
+								},
+								{
+									"x": -38.70309829711914,
+									"y": -45.38719940185547
+								},
+								{
+									"x": -39.79800033569336,
+									"y": -44.32059860229492
+								},
+								{
+									"x": -40.880401611328125,
+									"y": -45.39659881591797
+								},
+								{
+									"x": -45.44720077514648,
+									"y": -40.83340072631836
+								},
+								{
+									"x": -44.350399017333984,
+									"y": -39.75870132446289
+								},
+								{
+									"x": -45.42879867553711,
+									"y": -38.658199310302734
+								},
+								{
+									"x": -46.529300689697266,
+									"y": -39.73659896850586
+								},
+								{
+									"x": -50.52970123291016,
+									"y": -34.57699966430664
+								},
+								{
+									"x": -49.16790008544922,
+									"y": -33.8224983215332
+								},
+								{
+									"x": -49.940799713134766,
+									"y": -32.48649978637695
+								},
+								{
+									"x": -51.3026008605957,
+									"y": -33.215301513671875
+								},
+								{
+									"x": -54.48809814453125,
+									"y": -27.649200439453125
+								},
+								{
+									"x": -53.18600082397461,
+									"y": -26.87350082397461
+								},
+								{
+									"x": -53.94649887084961,
+									"y": -25.554399490356445
+								},
+								{
+									"x": -55.252899169921875,
+									"y": -26.343299865722656
+								},
+								{
+									"x": -57.754398345947266,
+									"y": -20.29640007019043
+								},
+								{
+									"x": -56.280799865722656,
+									"y": -19.892499923706055
+								},
+								{
+									"x": -56.67210006713867,
+									"y": -18.406200408935547
+								},
+								{
+									"x": -58.152099609375,
+									"y": -18.80699920654297
+								},
+								{
+									"x": -59.839900970458984,
+									"y": -12.551300048828123
+								},
+								{
+									"x": -58.3577995300293,
+									"y": -12.160799980163574
+								},
+								{
+									"x": -58.730899810791016,
+									"y": -10.69279956817627
+								},
+								{
+									"x": -60.21039962768555,
+									"y": -11.090299606323242
+								},
+								{
+									"x": -61.07709884643555,
+									"y": -4.619949817657471
+								},
+								{
+									"x": -59.553199768066406,
+									"y": -4.619949817657471
+								},
+								{
+									"x": -59.553199768066406,
+									"y": -3.0978500843048096
+								},
+								{
+									"x": -61.07709884643555,
+									"y": -3.0978500843048096
+								},
+								{ "x": -61.07709884643555, "y": -1.25 },
+								{ "x": -67.0, "y": -1.25 },
+								{ "x": -67.0, "y": 0.25 },
+								{ "x": -475.0, "y": 0.25 },
+								{ "x": -475.0, "y": -450.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -475.0, "y": 450.0 },
+								{ "x": -475.0, "y": 0.0 },
+								{ "x": -67.0, "y": 0.0 },
+								{ "x": -67.0, "y": 1.5 },
+								{ "x": -61.07709884643555, "y": 1.5 },
+								{
+									"x": -61.07709884643555,
+									"y": 3.3667399883270264
+								},
+								{
+									"x": -59.553199768066406,
+									"y": 3.3667399883270264
+								},
+								{
+									"x": -59.553199768066406,
+									"y": 4.8992600440979
+								},
+								{
+									"x": -61.07709884643555,
+									"y": 4.8992600440979
+								},
+								{
+									"x": -60.21609878540039,
+									"y": 11.40019989013672
+								},
+								{
+									"x": -58.73970031738281,
+									"y": 10.972100257873535
+								},
+								{
+									"x": -58.32320022583008,
+									"y": 12.43630027770996
+								},
+								{
+									"x": -59.8474006652832,
+									"y": 12.84340000152588
+								},
+								{
+									"x": -58.14469909667969,
+									"y": 19.116899490356445
+								},
+								{
+									"x": -56.67229843139648,
+									"y": 18.70359992980957
+								},
+								{
+									"x": -56.27149963378906,
+									"y": 20.174100875854492
+								},
+								{
+									"x": -57.76409912109375,
+									"y": 20.57489967346191
+								},
+								{
+									"x": -55.26750183105469,
+									"y": 26.62849998474121
+								},
+								{
+									"x": -53.92900085449219,
+									"y": 25.850200653076172
+								},
+								{
+									"x": -53.16109848022461,
+									"y": 27.15690040588379
+								},
+								{
+									"x": -54.502201080322266,
+									"y": 27.93630027770996
+								},
+								{
+									"x": -51.25910186767578,
+									"y": 33.54790115356445
+								},
+								{
+									"x": -49.9119987487793,
+									"y": 32.75659942626953
+								},
+								{
+									"x": -49.153900146484375,
+									"y": 34.0890007019043
+								},
+								{
+									"x": -50.48619842529297,
+									"y": 34.86920166015625
+								},
+								{
+									"x": -46.53929901123047,
+									"y": 40.03459930419922
+								},
+								{
+									"x": -45.4379997253418,
+									"y": 38.949100494384766
+								},
+								{
+									"x": -44.3557014465332,
+									"y": 40.03150177001953
+								},
+								{
+									"x": -45.43489837646485,
+									"y": 41.113800048828125
+								},
+								{
+									"x": -40.866600036621094,
+									"y": 45.68370056152344
+								},
+								{
+									"x": -39.78710174560547,
+									"y": 44.5906982421875
+								},
+								{
+									"x": -38.6963996887207,
+									"y": 45.671600341796875
+								},
+								{
+									"x": -39.77880096435547,
+									"y": 46.75080108642578
+								},
+								{
+									"x": -34.56949996948242,
+									"y": 50.68360137939453
+								},
+								{
+									"x": -33.82709884643555,
+									"y": 49.42359924316406
+								},
+								{
+									"x": -32.47959899902344,
+									"y": 50.17839813232422
+								},
+								{
+									"x": -33.28110122680664,
+									"y": 51.50690078735352
+								},
+								{
+									"x": -27.69379997253418,
+									"y": 54.731300354003906
+								},
+								{
+									"x": -26.936899185180664,
+									"y": 53.41379928588867
+								},
+								{
+									"x": -25.5846004486084,
+									"y": 54.16939926147461
+								},
+								{
+									"x": -26.3572998046875,
+									"y": 55.49580001831055
+								},
+								{
+									"x": -20.325599670410156,
+									"y": 58.0078010559082
+								},
+								{
+									"x": -19.96500015258789,
+									"y": 56.51390075683594
+								},
+								{
+									"x": -18.45829963684082,
+									"y": 56.90890121459961
+								},
+								{
+									"x": -18.853200912475582,
+									"y": 58.41130065917969
+								},
+								{
+									"x": -12.62310028076172,
+									"y": 60.05059814453125
+								},
+								{
+									"x": -12.237700462341309,
+									"y": 58.590599060058594
+								},
+								{
+									"x": -10.7076997756958,
+									"y": 58.987701416015625
+								},
+								{
+									"x": -11.12339973449707,
+									"y": 60.46160125732422
+								},
+								{
+									"x": -4.6561598777771,
+									"y": 61.31869888305664
+								},
+								{
+									"x": -4.6561598777771,
+									"y": 59.79610061645508
+								},
+								{
+									"x": -3.154510021209717,
+									"y": 59.79610061645508
+								},
+								{ "x": -3.154510021209717, "y": 61.25 },
+								{ "x": -1.25, "y": 61.25 },
+								{ "x": -1.25, "y": 67.25 },
+								{ "x": 0.25, "y": 67.25 },
+								{ "x": 0.25, "y": 450.0 },
+								{ "x": -475.0, "y": 450.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe8253fcd46caf": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S2_SolidWalls",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 7.199999809265137
+						}
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_solidwall.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -19.75, "y": -6.75 },
+								{ "x": -26.5, "y": -6.75 },
+								{ "x": -26.5, "y": -15.75 },
+								{ "x": -19.75, "y": -15.75 },
+								{ "x": -19.75, "y": -13.0 },
+								{ "x": -20.25, "y": -13.0 },
+								{ "x": -20.25, "y": -15.25 },
+								{ "x": -26.0, "y": -15.25 },
+								{ "x": -26.0, "y": -7.25 },
+								{ "x": -20.25, "y": -7.25 },
+								{ "x": -20.25, "y": -11.75 },
+								{ "x": -19.75, "y": -11.75 },
+								{ "x": -19.75, "y": -6.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -15.0, "y": 19.75 },
+								{ "x": -14.5, "y": 19.75 },
+								{ "x": -14.5, "y": 26.5 },
+								{ "x": 15.25, "y": 26.5 },
+								{ "x": 15.25, "y": 19.75 },
+								{ "x": 15.75, "y": 19.75 },
+								{ "x": 15.75, "y": 27.0 },
+								{ "x": -15.0, "y": 27.0 },
+								{ "x": -15.0, "y": 19.75 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -14.5, "y": 18.5 },
+								{ "x": -15.0, "y": 18.5 },
+								{ "x": -15.0, "y": 5.75 },
+								{ "x": -14.5, "y": 5.75 },
+								{ "x": -14.5, "y": 18.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.75, "y": 18.5 },
+								{ "x": 15.25, "y": 18.5 },
+								{ "x": 15.25, "y": 5.75 },
+								{ "x": 15.75, "y": 5.75 },
+								{ "x": 15.75, "y": 18.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 15.75, "y": 4.5 },
+								{ "x": 15.25, "y": 4.5 },
+								{ "x": 15.25, "y": -3.25 },
+								{ "x": -14.5, "y": -3.25 },
+								{ "x": -14.5, "y": 4.5 },
+								{ "x": -15.0, "y": 4.5 },
+								{ "x": -15.0, "y": -3.75 },
+								{ "x": 15.75, "y": -3.75 },
+								{ "x": 15.75, "y": 4.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -0.75, "y": -46.5 },
+								{ "x": -0.75, "y": -42.0 },
+								{ "x": 5.5, "y": -42.0 },
+								{ "x": 5.5, "y": -46.5 },
+								{ "x": -0.75, "y": -46.5 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -39.75, "y": -22.75 },
+								{ "x": -45.75, "y": -22.75 },
+								{ "x": -45.75, "y": -27.25 },
+								{ "x": -39.75, "y": -27.25 },
+								{ "x": -39.75, "y": -22.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe8d523c4f7eeb": {
+			"parent": "cafeb638c1044b2d",
+			"name": "Water",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -5.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_water.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -70.0, "y": 70.0 },
+								{ "x": 70.0, "y": 70.0 },
+								{ "x": 70.0, "y": -70.0 },
+								{ "x": -70.0, "y": -70.0 },
+								{ "x": -70.0, "y": 70.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafefec199a10c53": {
+			"parent": "cafe8c5b5d465189",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0867919996380806,
+							"y": -0.020437000319361687,
+							"z": 0.2939459979534149
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 9.906330108642578,
+						"y": 12.88860034942627,
+						"z": 3.6113998889923096
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8c5b5d465189",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8c5b5d465189": {
+			"parent": "cafe5688fe4db6f8",
+			"name": "AreaDiscovered_LockerRoom",
+			"factory": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/areadiscovered_helper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 18.781230926513672,
+							"y": 17.357690811157227,
+							"z": -1.4685980081558228
+						}
+					}
+				},
+				"m_pTextLine": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_graduation.sweetmenutext?/map_areadiscovered_graduation_lockerroom.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"AreasEntered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafefec199a10c53"]
+				},
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "AD_GRADUATION_LOCKER"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "13d17e90-8dcb-4599-8ded-38de0bca5351"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe5688fe4db6f8": {
+			"parent": "cafe5ee02d7cfe84",
+			"name": "AreaDiscovered_Gradiation",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafeea10bbbdcd1d": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S3_Stairs",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 12.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_stairsup.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": 19.25, "y": -15.75 },
+								{ "x": 12.5, "y": -15.75 },
+								{ "x": 12.5, "y": -18.25 },
+								{ "x": 19.25, "y": -18.25 },
+								{ "x": 19.25, "y": -15.75 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		},
+		"cafe07e0a78c27f8": {
+			"parent": "cafeb638c1044b2d",
+			"name": "S3_FloorInside",
+			"factory": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/mapexportentities.template?/mapmarker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 12.0 }
+					}
+				},
+				"m_pSvgViewFactory": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/templates/ui/mapexportentities.template?/mapmarkup_floorinside.entitytemplate].pc_entitytemplate",
+						"flag": "5F"
+					}
+				},
+				"m_aData": {
+					"type": "TArray<SMapMarkerData>",
+					"value": [
+						{
+							"pathPoints": [
+								{ "x": -26.5, "y": 27.0 },
+								{ "x": -14.5, "y": 27.0 },
+								{ "x": -14.5, "y": -3.25 },
+								{ "x": -9.75, "y": -3.25 },
+								{ "x": -9.75, "y": 0.5 },
+								{ "x": -4.5, "y": 0.5 },
+								{ "x": -4.5, "y": -3.25 },
+								{ "x": 5.25, "y": -3.25 },
+								{ "x": 5.25, "y": 0.5 },
+								{ "x": 10.5, "y": 0.5 },
+								{ "x": 10.5, "y": -3.25 },
+								{ "x": 15.25, "y": -3.25 },
+								{ "x": 15.25, "y": 27.0 },
+								{ "x": 23.0, "y": 27.0 },
+								{ "x": 23.0, "y": -19.75 },
+								{ "x": 18.75, "y": -19.75 },
+								{ "x": 18.75, "y": -15.75 },
+								{ "x": -26.5, "y": -15.75 },
+								{ "x": -26.5, "y": 27.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": 10.5, "y": 27.0 },
+								{ "x": 5.25, "y": 27.0 },
+								{ "x": 5.25, "y": 23.25 },
+								{ "x": 10.5, "y": 23.25 },
+								{ "x": 10.5, "y": 27.0 }
+							]
+						},
+						{
+							"pathPoints": [
+								{ "x": -4.5, "y": 27.0 },
+								{ "x": -9.75, "y": 27.0 },
+								{ "x": -9.75, "y": 23.25 },
+								{ "x": -4.5, "y": 23.25 },
+								{ "x": -4.5, "y": 27.0 }
+							]
+						}
+					]
+				},
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb638c1044b2d"
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "brick",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

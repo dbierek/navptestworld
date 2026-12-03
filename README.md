@@ -2,9 +2,14 @@
 ## A Hitman: World of Assassination Mod for testing Navmeshes
 ![Navp Test World](https://github.com/dbierek/NavpTestWorld/blob/main/blobs/images/atomicforce/navptestworld/background.jpg?raw=true)
 ![Current NAVP visualization](https://github.com/dbierek/NavpTestWorld/blob/main/blobs/images/navviewer/img.png?raw=true)
+
 ### Mod description:
 This mod is designed to test custom Navmeshes created using NavTool in [ZHMTools](https://github.com/OrfeasZ/ZHMTools) and [NavKit](https://github.com/glacier-modding/NavKit).  
-To use the new updates to [NavTool](https://github.com/OrfeasZ/ZHMTools/tree/master/Tools/NavTool/Src), download the NavTool-win-x64.zip file from the latest release of ZHMTools and extract the contents. Then go to the folder where `NavTool.exe` is and launch the `NavTool.exe` executible with the appropriate arguments using the following instructions:  
+
+> ## **Note:**
+> ###  The following manual process has been superseded by being able to use [NavKit](https://github.com/glacier-modding/NavKit) to generate Navp files automatically.
+
+To use the new updates to [NavTool](https://github.com/OrfeasZ/ZHMTools/tree/master/Tools/NavTool/Src), download the NavTool-win-x64.zip file from the latest release of ZHMTools and extract the contents. Then go to the folder where `NavTool.exe` is and launch the `NavTool.exe` executable with the appropriate arguments using the following instructions:  
 It will read from NAVP or JSON depending on the filename in the first argument. If the filename contains JSON it will open and parse that JSON file.   
 ### Writing to NAVP:  
 Use the `--navp` flag and enter the output filename.  
