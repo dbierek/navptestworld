@@ -476,6 +476,174 @@
 			"name": "CHARSET_Gecko_Guard_PenthouseGuards_M",
 			"factory": "[assembly:/_pro/characters/templates/gecko/char_gecko_guards.template?/charset_gecko_guard_penthouseguards_m.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/characters/templates/gecko/char_gecko_guards.template?/charset_gecko_guard_penthouseguards_m.entitytemplate].pc_entityblueprint"
+		},
+		"319ce03cd89c99dc": {
+			"parent": "fffffffffffffffe",
+			"name": "Golden_Civilian_Guest_M_PRO176600",
+			"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+			"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+			"properties": {
+				"m_DamageMultipliers": {
+					"type": "SBodyPartDamageMultipliers",
+					"value": {
+						"m_fHeadDamageMultiplier": 3,
+						"m_fFaceDamageMultiplier": 3,
+						"m_fArmDamageMultiplier": 1,
+						"m_fLArmDamageScalar": 0,
+						"m_fRArmDamageScalar": 0,
+						"m_fHandDamageMultiplier": 0.5,
+						"m_fLHandDamageScalar": 0,
+						"m_fRHandDamageScalar": 0,
+						"m_fLegDamageMultiplier": 0.6000000238418579,
+						"m_fLLegDamageScalar": 0,
+						"m_fRLegDamageScalar": 0,
+						"m_fTorsoDamageMultiplier": 1,
+						"m_bApplyLeftRightScalars": false
+					}
+				},
+				"m_eActorType": {
+					"type": "EActorType",
+					"value": "eAT_Civilian"
+				},
+				"m_eActorCCClass": {
+					"type": "EActorCCPreset",
+					"value": "ACCP_CivilianeMale"
+				},
+				"m_eSoundFootwearType": {
+					"type": "EHM5SoundFootwearType",
+					"value": "EFWT_LEATHER"
+				},
+				"m_aCharSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"229a4da66031769c"
+					]
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "cfc20192-0c87-4490-936f-7ae7ef038c55"
+				},
+				"m_pParentOutfit": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "6736fcbbd3e73209",
+						"externalScene": "[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+					}
+				},
+				"m_sCommonName": {
+					"type": "ZString",
+					"value": "Gecko_Civilian_Guest_M_PRO"
+				},
+				"m_sTitle": {
+					"type": "ZString",
+					"value": "Guest"
+				},
+				"m_rNameTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_golden.sweetmenutext?/golden_civilian_guest_m_name_cfc20192-0c87-4490-936f-7ae7ef038c55.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_golden.sweetmenutext?/golden_civilian_guest_m_description_cfc20192-0c87-4490-936f-7ae7ef038c55.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rDefaultVoiceVariations": {
+					"type": "TArray<EActorVoiceVariation>",
+					"value": [
+						"eAVV_CIVMALE05",
+						"eAVV_CIVMALE06",
+						"eAVV_CIVMALE07",
+						"eAVV_CIVMALE08",
+						"eAVV_CIVMALE09",
+						"eAVV_CIVMALE10",
+						"eAVV_CIVMALECH01",
+						"eAVV_CIVMALEHI03"
+					]
+				}
+			}
+		},
+		"5cdb27c513c65a6d": {
+			"parent": "319ce03cd89c99dc",
+			"name": "Prof_Golden_Civilian",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden_civilian.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden_civilian.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"319ce03cd89c99dc"
+					]
+				}
+			}
+		},
+		"f903a7a4ec90b141": {
+			"parent": "319ce03cd89c99dc",
+			"name": "Prof_Golden_Civilian_EventGuest",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden_civilian_eventguest.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden_civilian_eventguest.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"319ce03cd89c99dc"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"1881738ca8c1b1b4": {
+			"parent": "319ce03cd89c99dc",
+			"name": "Prof_Golden",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"319ce03cd89c99dc"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"229a4da66031769c": {
+			"parent": "319ce03cd89c99dc",
+			"name": "CHARSET_Gecko_Civilian_Guest_M",
+			"factory": "[assembly:/_pro/characters/templates/gecko/char_gecko_civilians.template?/charset_gecko_civilian_guest_m.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/gecko/char_gecko_civilians.template?/charset_gecko_civilian_guest_m.entitytemplate].pc_entityblueprint"
+		},
+		"fb021fae01590dd1": {
+			"parent": "319ce03cd89c99dc",
+			"name": "Keyword_FOLEY_OUTFIT_CIV_CLOTH_LIGHT",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_outfit_civ_cloth_light.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_outfit_civ_cloth_light.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "319ce03cd89c99dc",
+					"postInit": true
+				}
+			}
+		},
+		"72c348e19fe9d8c5": {
+			"parent": "319ce03cd89c99dc",
+			"name": "Keyword_Prof_Class_Default",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"319ce03cd89c99dc"
+					],
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],
