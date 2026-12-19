@@ -1,0 +1,49 @@
+{
+    "hash_value": "00C32AB85F240E67",
+    "hash_offset": 98355451,
+    "hash_size": 2148636838,
+    "hash_resource_type": "PRIM",
+    "hash_reference_table_size": 85,
+    "hash_reference_table_dummy": 0,
+    "hash_size_final": 1828992,
+    "hash_size_in_memory": 4294967295,
+    "hash_size_in_video_memory": 4294967295,
+    "hash_reference_data": [
+        {
+            "hash": "00362C7336C3DBF9",
+            "flag": "1F"
+        },
+        {
+            "hash": "008F130FD43C7016",
+            "flag": "5F"
+        },
+        {
+            "hash": "[assembly:/_pro/characters/assets/_apparel/accessories/buttons/materials/buttons_03_shirt.mi].pc_mi",
+            "flag": "5F"
+        },
+        {
+            "hash": "00B8F2821B56E061",
+            "flag": "5F"
+        },
+        {
+            "hash": "[assembly:/_pro/characters/assets/hero/agent47/materials/agent47_accessories_02.mi].pc_mi",
+            "flag": "5F"
+        },
+        {
+            "hash": "00015342EF584361",
+            "flag": "5F"
+        },
+        {
+            "hash": "[assembly:/_pro/characters/assets/_apparel/accessories/buttons/materials/buttons_01.mi].pc_mi",
+            "flag": "5F"
+        },
+        {
+            "hash": "[assembly:/_pro/characters/assets/guards/hokkaido/bodyguards/materials/male_reg_hokkaido_bodyguard_jacket.mi].pc_mi",
+            "flag": "5F"
+        },
+        {
+            "hash": "[assembly:/_pro/characters/assets/individuals/paris/philip/materials/male_reg_philip_01_tie_01.mi].pc_mi",
+            "flag": "5F"
+        }
+    ]
+}
