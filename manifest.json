@@ -241,6 +241,21 @@
 			"runtimeID": "00554EA630995F8F",
 			"comment": "[modules:/zmorphemefovsource.class].pc_entityblueprint",
 			"toChunk": 2
+		},
+		{
+			"runtimeID": "0033A0B9F0CF4144",
+			"comment": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/chair_antique_a_destructible.entitytemplate].pc_entitytype: brings the destruction system and the wood effects the chair uses",
+			"toChunk": 2
+		},
+		{
+			"runtimeID": "003527260F10DC07",
+			"comment": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/chair_antique_a_destructible.entitytemplate].pc_entityblueprint",
+			"toChunk": 2
+		},
+		{
+			"runtimeID": "00305ACC27584362",
+			"comment": "[assembly:/_pro/environment/materials/generic/wood/wood_beam_rough_b.mi].pc_mi",
+			"toChunk": 2
 		}
 	],
 	"options": [

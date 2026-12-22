@@ -1,0 +1,21 @@
+{
+    "hash_value": "00203A4E2C4BB6C4",
+    "hash_offset": 0,
+    "hash_size": 0,
+    "hash_resource_type": "PRIM",
+    "hash_reference_table_size": 22,
+    "hash_reference_table_dummy": 0,
+    "hash_size_final": 46176,
+    "hash_size_in_memory": 4294967295,
+    "hash_size_in_video_memory": 4294967295,
+    "hash_reference_data": [
+        {
+            "hash": "0037FD13B66BD9DD",
+            "flag": "1F"
+        },
+        {
+            "hash": "[assembly:/_pro/environment/materials/generic/wood/wood_beam_rough_b.mi].pc_mi",
+            "flag": "5F"
+        }
+    ]
+}
