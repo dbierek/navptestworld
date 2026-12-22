@@ -221,6 +221,26 @@
 			"runtimeID": "00F38FA3A2B0367C",
 			"comment": "[assembly:/templates/ui/mapmarkup.template?/mapstratum.entitytemplate].pc_entityblueprint",
 			"toChunk": 2
+		},
+		{
+			"runtimeID": "006023410045041D",
+			"comment": "[assembly:/templates/aspectdummy.aspect]([modules:/zlinkedentity.class].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect.entitytemplate].entitytype).pc_entitytype",
+			"toChunk": 2
+		},
+		{
+			"runtimeID": "00D32C7F52288E43",
+			"comment": "[assembly:/templates/aspectdummy.aspect]([modules:/zlinkedentity.class].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect.entitytemplate].entitytype).pc_entityblueprint",
+			"toChunk": 2
+		},
+		{
+			"runtimeID": "0079E6ECF757F092",
+			"comment": "[modules:/zmorphemefovsource.class].pc_entitytype",
+			"toChunk": 2
+		},
+		{
+			"runtimeID": "00554EA630995F8F",
+			"comment": "[modules:/zmorphemefovsource.class].pc_entityblueprint",
+			"toChunk": 2
 		}
 	],
 	"options": [

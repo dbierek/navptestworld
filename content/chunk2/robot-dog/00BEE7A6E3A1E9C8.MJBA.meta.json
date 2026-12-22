@@ -1,0 +1,17 @@
+{
+    "hash_value": "00BEE7A6E3A1E9C8",
+    "hash_offset": 0,
+    "hash_size": 0,
+    "hash_resource_type": "MJBA",
+    "hash_reference_table_size": 13,
+    "hash_reference_table_dummy": 0,
+    "hash_size_final": 5592,
+    "hash_size_in_memory": 4294967295,
+    "hash_size_in_video_memory": 4294967295,
+    "hash_reference_data": [
+        {
+            "hash": "00DB205433500983",
+            "flag": "1F"
+        }
+    ]
+}
