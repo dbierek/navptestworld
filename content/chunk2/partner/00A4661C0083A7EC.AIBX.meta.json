@@ -1,0 +1,21 @@
+{
+    "hash_value": "00A4661C0083A7EC",
+    "hash_offset": 0,
+    "hash_size": 0,
+    "hash_resource_type": "AIBX",
+    "hash_reference_table_size": 22,
+    "hash_reference_table_dummy": 0,
+    "hash_size_final": 0,
+    "hash_size_in_memory": 4294967295,
+    "hash_size_in_video_memory": 4294967295,
+    "hash_reference_data": [
+        {
+            "hash": "0028607138892D70",
+            "flag": "1F"
+        },
+        {
+            "hash": "000AB126F2F7C851",
+            "flag": "1F"
+        }
+    ]
+}

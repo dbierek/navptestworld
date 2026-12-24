@@ -2491,6 +2491,761 @@
 				}
 			}
 		},
+		"cafea1b700000001": {
+			"parent": "feed7bab590bac26",
+			"name": "Lucas Grey, Partner for 47",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 5,
+							"y": -2,
+							"z": 0
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "6c7f3f0e-47a6-4c1b-9d0e-0a47c4f1e906"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "f6c2f0da-c030-4337-8302-afa683b030cf"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 0
+				},
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Lucas Grey"
+				},
+				"m_nGrenadeIndex": {
+					"type": "int32",
+					"value": 1
+				},
+				"m_nWeaponIndex": {
+					"type": "int32",
+					"value": 1
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafea1b700000002": {
+			"parent": "cafea1b700000001",
+			"name": "Trigger_Partner",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/triggersphere.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/triggersphere.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 5,
+							"y": -2,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_fRadius": {
+					"type": "float32",
+					"value": 2.5
+				},
+				"m_bTestActors": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bTestHitman": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"OnEnter": {
+					"Promote": [
+						"cafea1b700000003",
+						"cafea1b700000004",
+						"cafea1b700000005"
+					],
+					"Disable": [
+						"cafea1b700000002"
+					]
+				}
+			}
+		},
+		"cafea1b700000003": {
+			"parent": "cafea1b700000001",
+			"name": "Partner for 47 Behavior",
+			"factory": "[assembly:/ai/behaviortrees/custom/partner_behavior.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/ai/behaviortrees/custom/partner_behavior.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000001",
+					"postInit": true
+				},
+				"Cover 1": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b70000000a",
+					"postInit": true
+				},
+				"Cover 2": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b70000000b",
+					"postInit": true
+				}
+			}
+		},
+		"cafea1b700000004": {
+			"parent": "cafe024f1af31d01",
+			"name": "Guard 01 against the Partner",
+			"factory": "[assembly:/ai/behaviortrees/custom/partner_guard_behavior.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/ai/behaviortrees/custom/partner_guard_behavior.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe024f1af31d01",
+					"postInit": true
+				},
+				"Partner": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000001",
+					"postInit": true
+				}
+			}
+		},
+		"cafea1b700000005": {
+			"parent": "cafe27e8497e657f",
+			"name": "Guard 02 against the Partner",
+			"factory": "[assembly:/ai/behaviortrees/custom/partner_guard_behavior.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/ai/behaviortrees/custom/partner_guard_behavior.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe27e8497e657f",
+					"postInit": true
+				},
+				"Partner": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000001",
+					"postInit": true
+				}
+			}
+		},
+		"cafea1b70000000a": {
+			"parent": "feed618f499f1ac7",
+			"name": "Partner_Cover_1",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0.9,
+							"y": -0.95,
+							"z": 0
+						}
+					}
+				}
+			}
+		},
+		"cafea1b70000000b": {
+			"parent": "feed618f499f1ac7",
+			"name": "Partner_Cover_2",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -0.9,
+							"y": -0.95,
+							"z": 0
+						}
+					}
+				}
+			}
+		},
+		"cafea1b700000006": {
+			"parent": "feed618f499f1ac7",
+			"name": "Cover_Desk_N",
+			"factory": "[modules:/zcoverplane.class].pc_entitytype",
+			"blueprint": "[modules:/zcoverplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": -1.4,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_fCoverDepth": {
+					"type": "float32",
+					"value": 0.14
+				},
+				"m_fCoverLength": {
+					"type": "float32",
+					"value": 2.0
+				},
+				"m_bNPCUseCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCShootOverCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eCoverSize": {
+					"type": "ZCoverPlane.ECoverSize",
+					"value": "eLowCover"
+				},
+				"m_bWindowCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCornerRightEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCornerLeftEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eCoverType": {
+					"type": "ZCoverPlane.ECoverType",
+					"value": "eCoverOnly"
+				}
+			}
+		},
+		"cafea1b700000007": {
+			"parent": "feed618f499f1ac7",
+			"name": "Cover_Desk_S",
+			"factory": "[modules:/zcoverplane.class].pc_entitytype",
+			"blueprint": "[modules:/zcoverplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 0,
+							"y": -2.6,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_fCoverDepth": {
+					"type": "float32",
+					"value": 0.14
+				},
+				"m_fCoverLength": {
+					"type": "float32",
+					"value": 2.0
+				},
+				"m_bNPCUseCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCShootOverCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eCoverSize": {
+					"type": "ZCoverPlane.ECoverSize",
+					"value": "eLowCover"
+				},
+				"m_bWindowCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCornerRightEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCornerLeftEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eCoverType": {
+					"type": "ZCoverPlane.ECoverType",
+					"value": "eCoverOnly"
+				}
+			}
+		},
+		"cafea1b700000008": {
+			"parent": "feed618f499f1ac7",
+			"name": "Cover_Wall_N",
+			"factory": "[modules:/zcoverplane.class].pc_entitytype",
+			"blueprint": "[modules:/zcoverplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 4,
+							"y": 3.5,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_fCoverDepth": {
+					"type": "float32",
+					"value": 0.14
+				},
+				"m_fCoverLength": {
+					"type": "float32",
+					"value": 7.6
+				},
+				"m_bNPCUseCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCShootOverCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eCoverSize": {
+					"type": "ZCoverPlane.ECoverSize",
+					"value": "eHighCover"
+				},
+				"m_bWindowCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCornerRightEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCornerLeftEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eCoverType": {
+					"type": "ZCoverPlane.ECoverType",
+					"value": "eCoverOnly"
+				}
+			}
+		},
+		"cafea1b700000009": {
+			"parent": "feed618f499f1ac7",
+			"name": "Cover_Wall_S",
+			"factory": "[modules:/zcoverplane.class].pc_entitytype",
+			"blueprint": "[modules:/zcoverplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 4,
+							"y": 2.9,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_fCoverDepth": {
+					"type": "float32",
+					"value": 0.14
+				},
+				"m_fCoverLength": {
+					"type": "float32",
+					"value": 7.6
+				},
+				"m_bNPCUseCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCShootOverCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eCoverSize": {
+					"type": "ZCoverPlane.ECoverSize",
+					"value": "eHighCover"
+				},
+				"m_bWindowCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCornerRightEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCornerLeftEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eCoverType": {
+					"type": "ZCoverPlane.ECoverType",
+					"value": "eCoverOnly"
+				}
+			}
+		},
+		"cafea1b70000000c": {
+			"parent": "cafea1b700000001",
+			"name": "Lucas Grey's Shots hurt Guards",
+			"factory": "[modules:/zactoritemaction.class].pc_entitytype",
+			"blueprint": "[modules:/zactoritemaction.class].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000001"
+				},
+				"m_rShootTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe024f1af31d01"
+				}
+			}
+		},
+		"cafea1b70000000d": {
+			"parent": "cafea1b700000001",
+			"name": "Guard 01's Shots hurt Lucas Grey",
+			"factory": "[modules:/zactoritemaction.class].pc_entitytype",
+			"blueprint": "[modules:/zactoritemaction.class].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe024f1af31d01"
+				},
+				"m_rShootTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000001"
+				}
+			}
+		},
+		"cafea1b70000000e": {
+			"parent": "cafea1b700000001",
+			"name": "Guard 02's Shots hurt Lucas Grey",
+			"factory": "[modules:/zactoritemaction.class].pc_entitytype",
+			"blueprint": "[modules:/zactoritemaction.class].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe27e8497e657f"
+				},
+				"m_rShootTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000001"
+				}
+			}
+		},
+		"cafea1b700000011": {
+			"parent": "cafea1b700000001",
+			"name": "Lucas Grey shoots",
+			"factory": "[modules:/zactorknowledgecondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorknowledgecondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000001"
+				},
+				"m_eMonitoredSharedEvent": {
+					"type": "EAISharedEventType",
+					"value": "AISET_Shooting"
+				}
+			}
+		},
+		"cafea1b700000012": {
+			"parent": "cafea1b700000011",
+			"name": "Lucas Grey shoots Changed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000011"
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Signal": [
+						"cafea1b700000013"
+					]
+				}
+			}
+		},
+		"cafea1b700000013": {
+			"parent": "cafea1b700000001",
+			"name": "Lucas Grey's first Shot",
+			"factory": "[modules:/zvoidsignalonceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvoidsignalonceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bSignaling": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fExpireInterval": {
+					"type": "float32",
+					"value": -1.0
+				}
+			},
+			"events": {
+				"Out": {
+					"Shoot": [
+						"cafea1b70000000c"
+					]
+				}
+			}
+		},
+		"cafea1b700000014": {
+			"parent": "cafea1b700000001",
+			"name": "Guard 01 shoots",
+			"factory": "[modules:/zactorknowledgecondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorknowledgecondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe024f1af31d01"
+				},
+				"m_eMonitoredSharedEvent": {
+					"type": "EAISharedEventType",
+					"value": "AISET_Shooting"
+				}
+			}
+		},
+		"cafea1b700000015": {
+			"parent": "cafea1b700000014",
+			"name": "Guard 01 shoots Changed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000014"
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Signal": [
+						"cafea1b700000016"
+					]
+				}
+			}
+		},
+		"cafea1b700000016": {
+			"parent": "cafea1b700000001",
+			"name": "Guard 01's first Shot",
+			"factory": "[modules:/zvoidsignalonceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvoidsignalonceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bSignaling": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fExpireInterval": {
+					"type": "float32",
+					"value": -1.0
+				}
+			},
+			"events": {
+				"Out": {
+					"Shoot": [
+						"cafea1b70000000d"
+					]
+				}
+			}
+		},
+		"cafea1b700000017": {
+			"parent": "cafea1b700000001",
+			"name": "Guard 02 shoots",
+			"factory": "[modules:/zactorknowledgecondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorknowledgecondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe27e8497e657f"
+				},
+				"m_eMonitoredSharedEvent": {
+					"type": "EAISharedEventType",
+					"value": "AISET_Shooting"
+				}
+			}
+		},
+		"cafea1b700000018": {
+			"parent": "cafea1b700000017",
+			"name": "Guard 02 shoots Changed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000017"
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Signal": [
+						"cafea1b700000019"
+					]
+				}
+			}
+		},
+		"cafea1b700000019": {
+			"parent": "cafea1b700000001",
+			"name": "Guard 02's first Shot",
+			"factory": "[modules:/zvoidsignalonceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvoidsignalonceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bSignaling": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fExpireInterval": {
+					"type": "float32",
+					"value": -1.0
+				}
+			},
+			"events": {
+				"Out": {
+					"Shoot": [
+						"cafea1b70000000e"
+					]
+				}
+			}
+		},
+		"cafea1b70000001a": {
+			"parent": "cafea1b700000001",
+			"name": "Lucas Grey is wounded",
+			"factory": "[modules:/zactorknowledgecondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorknowledgecondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000001"
+				},
+				"m_eMonitoredSharedEvent": {
+					"type": "EAISharedEventType",
+					"value": "AISET_Wounded"
+				}
+			}
+		},
+		"cafea1b70000001b": {
+			"parent": "cafea1b70000001a",
+			"name": "Lucas Grey is wounded Changed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b70000001a"
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Set": [
+						"cafea1b70000000f"
+					]
+				},
+				"OnFalse": {
+					"Clear": [
+						"cafea1b70000000f"
+					]
+				}
+			}
+		},
+		"cafea1b70000000f": {
+			"parent": "cafea1b700000001",
+			"name": "Protect Lucas Grey while he is wounded",
+			"factory": "[modules:/zaimodifieractor.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifieractor.class].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea1b700000001"
+				},
+				"m_bBlockDeath": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
 		"cafe024f1af31d01": {
 			"parent": "feed7bab590bac26",
 			"name": "CHAR_Gecko_Guard_PenthouseGuard_M_01",
@@ -9915,6 +10670,135 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafed5dd80a76421",
 					"postInit": true
+				}
+			}
+		},
+		"cafece1100000001": {
+			"parent": "feed78e0167ff76d",
+			"name": "skyscraper_staff_ceiling_floor_zmapped_a ceiling ramp",
+			"factory": "0065E6850BB157E2",
+			"blueprint": "00B6E9D9DA6DE143",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -180,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": -8,
+							"z": -0.02
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 2,
+						"y": 4,
+						"z": 1
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2abe20171b8b"
+				}
+			}
+		},
+		"cafece1100000002": {
+			"parent": "feed78e0167ff76d",
+			"name": "skyscraper_staff_ceiling_floor_zmapped_a ceiling upper floor east",
+			"factory": "0065E6850BB157E2",
+			"blueprint": "00B6E9D9DA6DE143",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -180,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": -56,
+							"z": -0.02
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 14,
+						"y": 28,
+						"z": 1
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee46a126a7b24"
+				}
+			}
+		},
+		"cafece1100000003": {
+			"parent": "feed78e0167ff76d",
+			"name": "skyscraper_staff_ceiling_floor_zmapped_a ceiling upper floor west",
+			"factory": "0065E6850BB157E2",
+			"blueprint": "00B6E9D9DA6DE143",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -180,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": -56,
+							"z": -0.02
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 14,
+						"y": 28,
+						"z": 1
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4ffbfd242862"
 				}
 			}
 		}

@@ -1,0 +1,94 @@
+{
+	"tempHash": "00019D70688B4314",
+	"tbluHash": "00E55A441C5E9FA9",
+	"rootEntity": "abcdde63e89be889",
+	"entities": {
+		"abcdde63e89be889": {
+			"parent": null,
+			"name": "Guard against the Partner",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"inputCopying": {
+				"Promote": {
+					"Promote": [
+						"abcd205d4cca138e"
+					]
+				}
+			},
+			"propertyAliases": {
+				"m_pActor": [
+					{
+						"originalProperty": "m_pActor",
+						"originalEntity": "abcd205d4cca138e"
+					}
+				],
+				"m_conditions": [
+					{
+						"originalProperty": "m_conditions",
+						"originalEntity": "abcdd969b2002886"
+					}
+				],
+				"Partner": [
+					{
+						"originalProperty": "ref_Partner",
+						"originalEntity": "abcdd969b2002886"
+					}
+				]
+			},
+			"exposedInterfaces": {
+				"ZBehaviorPromoterEntity": "abcd205d4cca138e",
+				"ZBehaviorEntityBase": "abcdd969b2002886",
+				"ZBehaviorTreeEntity": "abcdd969b2002886"
+			}
+		},
+		"abcdd969b2002886": {
+			"parent": "abcdde63e89be889",
+			"name": "Guard against the Partner Behavior",
+			"factory": "[assembly:/ai/behaviortrees/custom/partner_guard.aibt].pc_entitytype",
+			"blueprint": "[assembly:/ai/behaviortrees/custom/partner_guard.aibt].pc_entityblueprint",
+			"properties": {
+				"m_sMatch": {
+					"type": "ZString",
+					"value": "BT_OVERRIDE"
+				},
+				"m_conditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"ref_Partner": {
+					"type": "SEntityTemplateReference",
+					"value": null,
+					"postInit": true
+				}
+			}
+		},
+		"abcd205d4cca138e": {
+			"parent": "abcdde63e89be889",
+			"name": "Guard against the Partner Promoter",
+			"factory": "[modules:/zbehaviorpromoterentity.class].pc_entitytype",
+			"blueprint": "[modules:/zbehaviorpromoterentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": null,
+					"postInit": true
+				},
+				"m_pBehavior": {
+					"type": "SEntityTemplateReference",
+					"value": "abcdd969b2002886",
+					"postInit": true
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

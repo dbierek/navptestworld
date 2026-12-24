@@ -1,0 +1,13 @@
+{
+	"6c7f3f0e-47a6-4c1b-9d0e-0a47c4f1e906": {
+		"ID_": "6c7f3f0e-47a6-4c1b-9d0e-0a47c4f1e906",
+		"Name": "Lucas Grey",
+		"Outfit": "f6c2f0da-c030-4337-8302-afa683b030cf",
+		"OutfitVariationIndex": 0,
+		"CharacterSetIndex": 0,
+		"Description": "Unknown",
+		"Description_LOC": "actor_description",
+		"Image": "images/actors/actor_f6c2f0da-c030-4337-8302-afa683b030cf_0_0_0.jpg",
+		"Tile": "images/actors/default_target.png"
+	}
+}

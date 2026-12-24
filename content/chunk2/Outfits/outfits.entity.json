@@ -644,6 +644,326 @@
 					"postInit": true
 				}
 			}
+		},
+		"cafe1ca500000001": {
+			"parent": "fffffffffffffffe",
+			"name": "Trapped_Unique_LucasGrey_M",
+			"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+			"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+			"properties": {
+				"m_DamageMultipliers": {
+					"type": "SBodyPartDamageMultipliers",
+					"value": {
+						"m_fHeadDamageMultiplier": 3.0,
+						"m_fFaceDamageMultiplier": 3.0,
+						"m_fArmDamageMultiplier": 1.0,
+						"m_fLArmDamageScalar": 0.0,
+						"m_fRArmDamageScalar": 0.0,
+						"m_fHandDamageMultiplier": 0.5,
+						"m_fLHandDamageScalar": 0.0,
+						"m_fRHandDamageScalar": 0.0,
+						"m_fLegDamageMultiplier": 0.6000000238418579,
+						"m_fLLegDamageScalar": 0.0,
+						"m_fRLegDamageScalar": 0.0,
+						"m_fTorsoDamageMultiplier": 1.0,
+						"m_bApplyLeftRightScalars": false
+					}
+				},
+				"m_bHeroDisguiseAvailable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_fHitPoints": {
+					"type": "float32",
+					"value": 10000.0
+				},
+				"m_bWeaponsAllowed": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eSoundFootwearType": {
+					"type": "EHM5SoundFootwearType",
+					"value": "EFWT_LEATHER"
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "f6c2f0da-c030-4337-8302-afa683b030cf"
+				},
+				"m_aAnimationSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000007",
+						"cafe1ca500000002",
+						"cafe1ca500000009"
+					]
+				},
+				"m_pParentOutfit": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "1357f3657950d38e",
+						"externalScene": "[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+					}
+				},
+				"m_AvailableWeaponKeys": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000008",
+						"cafe1ca500000004"
+					]
+				},
+				"m_sCommonName": {
+					"type": "ZString",
+					"value": "Trapped_Unique_LucasGrey_M"
+				},
+				"m_sTitle": {
+					"type": "ZString",
+					"value": "Lucas Grey"
+				},
+				"m_eOutfitAICategory": {
+					"type": "EOutfitAICategory",
+					"value": "OAC_Queensgrd"
+				},
+				"m_rDefaultVoiceVariations": {
+					"type": "TArray<EActorVoiceVariation>",
+					"value": [
+						"eAVV_SPECOPS01",
+						"eAVV_SPECOPS02",
+						"eAVV_BDYGRD06"
+					]
+				},
+				"m_eOutfitType": {
+					"type": "EOutfitType",
+					"value": "eOT_Guard"
+				},
+				"m_aCharSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000013"
+					],
+					"postInit": true
+				},
+				"m_AvailableGrenadeKeys": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000010"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe1ca500000002": {
+			"parent": "cafe1ca500000001",
+			"name": "VRI_Bodyguard_AssaultRifle_Evacuate_VIP",
+			"factory": "[assembly:/_pro/design/actor/animvariation.template?/vri_bodyguard_assaultrifle_evacuate_vip.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/animvariation.template?/vri_bodyguard_assaultrifle_evacuate_vip.entitytemplate].pc_entityblueprint"
+		},
+		"cafe1ca500000003": {
+			"parent": "cafe1ca500000001",
+			"name": "Prof_Golden_Guard_Penthouse",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden_guard_penthouse.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden_guard_penthouse.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000001"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe1ca500000004": {
+			"parent": "cafe1ca500000001",
+			"name": "DONT_USE_ON_LEVEL_ItemKey__AR_ Shashka A33 Covert",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "226c2548-53e0-4703-873c-366e2c38dc5f"
+				}
+			}
+		},
+		"cafe1ca500000005": {
+			"parent": "cafe1ca500000001",
+			"name": "Keyword_Prof_Class_Default",
+			"factory": "007A51A2AFEC0D1A",
+			"blueprint": "00B0282A41C1CF2E",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000001"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe1ca500000006": {
+			"parent": "cafe1ca500000001",
+			"name": "Keyword_ActorIdentifier_Guard",
+			"factory": "[assembly:/_pro/design/actor/actoridentifierkeywords.template?/keyword_actoridentifier_guard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/actoridentifierkeywords.template?/keyword_actoridentifier_guard.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000001"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe1ca500000007": {
+			"parent": "cafe1ca500000001",
+			"name": "VRI_Bodyguard_Pistol_Evacuate_VIP",
+			"factory": "[assembly:/_pro/design/actor/animvariation.template?/vri_bodyguard_pistol_evacuate_vip.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/animvariation.template?/vri_bodyguard_pistol_evacuate_vip.entitytemplate].pc_entityblueprint"
+		},
+		"cafe1ca500000008": {
+			"parent": "cafe1ca500000001",
+			"name": "DONT_USE_ON_LEVEL_ItemKey__SMG_ DAK X3 NPC COVERT",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "bbabd2bd-6e21-4b9b-a361-71bc255fc9b9"
+				}
+			}
+		},
+		"cafe1ca500000009": {
+			"parent": "cafe1ca500000001",
+			"name": "VRI_Bodyguard_Smg_Ump_Evacuate_VIP",
+			"factory": "[assembly:/_pro/design/actor/animvariation.template?/vri_bodyguard_smg_ump_evacuate_vip.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/animvariation.template?/vri_bodyguard_smg_ump_evacuate_vip.entitytemplate].pc_entityblueprint"
+		},
+		"cafe1ca50000000a": {
+			"parent": "cafe1ca500000001",
+			"name": "Keyword_DIALOGUE_GENERIC_TYPE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_generic_type.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_generic_type.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1ca500000001",
+					"postInit": true
+				}
+			}
+		},
+		"cafe1ca50000000b": {
+			"parent": "cafe1ca500000001",
+			"name": "KeywordEntity_FOLEY_OUTFIT_ARMYVEST",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_armyvest.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_armyvest.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000001"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe1ca50000000c": {
+			"parent": "cafe1ca500000001",
+			"name": "Keyword_MUSIC_OUTFIT_REWARD",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_music_outfit_reward.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_music_outfit_reward.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1ca500000001",
+					"postInit": true
+				}
+			}
+		},
+		"cafe1ca50000000d": {
+			"parent": "cafe1ca500000001",
+			"name": "Keyword_Prof_Class_Guard_Heavy",
+			"factory": "00364659808ED13C",
+			"blueprint": "003A7D4D8810414B",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000001"
+					]
+				}
+			}
+		},
+		"cafe1ca50000000e": {
+			"parent": "cafe1ca500000001",
+			"name": "Keyword_Prof_Class_Guard_Light",
+			"factory": "003F8A8A859AE133",
+			"blueprint": "0059DEB85AA5AFED",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000001"
+					]
+				}
+			}
+		},
+		"cafe1ca50000000f": {
+			"parent": "cafe1ca500000001",
+			"name": "Keyword_DIALOGUE_NPC_BODYGUARD",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_bodyguard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_bodyguard.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1ca500000001"
+				}
+			}
+		},
+		"cafe1ca500000010": {
+			"parent": "cafe1ca500000001",
+			"name": "ItemKey__Grenade_ Flash 1",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "042fae7b-fe9e-4a83-ac7b-5c914a71b2ca"
+				}
+			}
+		},
+		"cafe1ca500000011": {
+			"parent": "cafe1ca500000001",
+			"name": "Prof_Golden_Guard",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden_guard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden_guard.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000001"
+					]
+				}
+			}
+		},
+		"cafe1ca500000012": {
+			"parent": "cafe1ca500000001",
+			"name": "Prof_Golden",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ca500000001"
+					]
+				}
+			}
+		},
+		"cafe1ca500000013": {
+			"parent": "cafe1ca500000001",
+			"name": "CHARSET_Cinematic_LucasGrey_Signature",
+			"factory": "[assembly:/_pro/cinematics/h3_cinematics/cine_h3_characters/cine_h3_characters.template?/charset_cinematic_lucasgrey_signature.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/cinematics/h3_cinematics/cine_h3_characters/cine_h3_characters.template?/charset_cinematic_lucasgrey_signature.entitytemplate].pc_entityblueprint"
 		}
 	},
 	"propertyOverrides": [],

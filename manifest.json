@@ -8,6 +8,16 @@
 	"blobsFolders": ["blobs"],
 	"dependencies": [
 		{
+			"runtimeID": "00A8286007912EDF",
+			"comment": "[assembly:/_pro/cinematics/h3_cinematics/cine_h3_characters/cine_h3_characters.template?/charset_cinematic_lucasgrey_signature.entitytemplate].pc_entitytype: the looks of Lucas Grey, which only chunk 7 has",
+			"toChunk": 2
+		},
+		{
+			"runtimeID": "0028607138892D70",
+			"comment": "[modules:/zbehaviortreeentity.class].pc_entitytype: the class of behavior trees in a scene, which only chunk 15 has",
+			"toChunk": 2
+		},
+		{
 			"runtimeID": "00194931A7FA2F7D",
 			"comment": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/leather_chair_italian_a.entitytemplate].pc_entitytype",
 			"toChunk": 2
