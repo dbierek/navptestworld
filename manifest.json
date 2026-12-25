@@ -1,328 +1,80 @@
 {
-	"$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
 	"id": "AtomicForce.NavpTestWorld",
 	"name": "NavpTestWorld",
 	"description": "A mod for testing custom NAVPs",
 	"authors": ["AtomicForce"],
-	"contentFolders": ["content"],
-	"blobsFolders": ["blobs"],
-	"dependencies": [
-		{
-			"runtimeID": "00A8286007912EDF",
-			"comment": "[assembly:/_pro/cinematics/h3_cinematics/cine_h3_characters/cine_h3_characters.template?/charset_cinematic_lucasgrey_signature.entitytemplate].pc_entitytype: the looks of Lucas Grey, which only chunk 7 has",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0028607138892D70",
-			"comment": "[modules:/zbehaviortreeentity.class].pc_entitytype: the class of behavior trees in a scene, which only chunk 15 has",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00194931A7FA2F7D",
-			"comment": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/leather_chair_italian_a.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00E16387CDF34A67",
-			"comment": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/medieval_oak_desk_a.entitytemplate].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0052E5B3D8FA929F",
-			"comment": "voxelspace (template): the voxel space box of Haven's drones",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "009ACD689334951A",
-			"comment": "voxelspace_gizmo (template): a drone spawn point",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0058EE1AF6B562AA",
-			"comment": "voxelspace_drama (template)",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0063E8CBBB5768D6",
-			"comment": "voxelspace_role (template)",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0057764AA22E4872",
-			"comment": "voxelspace_dramaproxy (template)",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0070C7F15BC48E74",
-			"comment": "voxelspace_movetobehaviour (template)",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "008EBF30EBA223A2",
-			"comment": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_drone.entitytemplate].pc_entitytemplate",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00276D8A5293A5A0",
-			"comment": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_droneagent.entitytemplate].pc_entitytemplate",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00A8B0825D065C99",
-			"comment": "[assembly:/_pro/environment/templates/foliage/scatter_foliage.template?/scattermaterial_grass_beach_grouped.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00F3FF9364FEE984",
-			"comment": "[modules:/zvoxelspaceagentspawner.class].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "000258FCFD215EBC",
-			"comment": "[modules:/zvoxelspaceagentspawner.class].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00BDE4E57CBE5BA2",
-			"comment": "[assembly:/templates/crowd/crowdanimlibraries_activities.template?/animationlibrary_mr_activities.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "005102AB5CF8C0E2",
-			"comment": "[assembly:/templates/crowd/crowdanimlibraries_activities.template?/animationlibrary_mr_activities.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00898B8F41DD1690",
-			"comment": "[assembly:/templates/crowd/crowdanimlibraries_activities.template?/animationlibrary_fr_activities.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "004BACAD7F23BF53",
-			"comment": "[assembly:/templates/crowd/crowdanimlibraries_activities.template?/animationlibrary_fr_activities.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "005E160165E0311F",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_1.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0000A0367FAE22EC",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_1.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00B9C906F5185420",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_2.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00FFA28AF2E3E058",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_2.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "007F6BC6D253401C",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_3.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00DC9D9662E6FD28",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_3.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00E610D281D48939",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_4.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "006727065799F36D",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_4.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00C6E9C0D9B034B3",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_5.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00748DBF7CE1FF12",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_5.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0090AF54EC3C5F6E",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_6.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00B03FE42EEBB598",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_m_6.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "007FA6DDF0CBDEF5",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_1.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "009A86C1BF378E50",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_1.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "007D2DFA30B51CDF",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_2.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0003F0472EDB21E7",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_2.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0096F3F82D58C1E9",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_3.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "009BF3BBCA6E5A85",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_3.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "003CAA9497E62B08",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_4.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "006B57AA7A53C92D",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_4.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00FFFB4EEB374D4D",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_5.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00F2D80AC859EDF6",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_5.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00B2E0B012772848",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_6.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "000882A0E595F776",
-			"comment": "[assembly:/_pro/characters/templates/stingray/char_opulent_elusivetarget_greentini_crowd.template?/char_greentini_crowd_f_6.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "000191F2AD467AEB",
-			"comment": "[assembly:/templates/ui/mapmarkup.template?/mapstratum.entitytemplate].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00F38FA3A2B0367C",
-			"comment": "[assembly:/templates/ui/mapmarkup.template?/mapstratum.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "006023410045041D",
-			"comment": "[assembly:/templates/aspectdummy.aspect]([modules:/zlinkedentity.class].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect.entitytemplate].entitytype).pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00D32C7F52288E43",
-			"comment": "[assembly:/templates/aspectdummy.aspect]([modules:/zlinkedentity.class].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect.entitytemplate].entitytype).pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0079E6ECF757F092",
-			"comment": "[modules:/zmorphemefovsource.class].pc_entitytype",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00554EA630995F8F",
-			"comment": "[modules:/zmorphemefovsource.class].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "0033A0B9F0CF4144",
-			"comment": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/chair_antique_a_destructible.entitytemplate].pc_entitytype: brings the destruction system and the wood effects the chair uses",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "003527260F10DC07",
-			"comment": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/chair_antique_a_destructible.entitytemplate].pc_entityblueprint",
-			"toChunk": 2
-		},
-		{
-			"runtimeID": "00305ACC27584362",
-			"comment": "[assembly:/_pro/environment/materials/generic/wood/wood_beam_rough_b.mi].pc_mi",
-			"toChunk": 2
+	"version": "0.1.0",
+	"frameworkVersion": "3.0.1",
+	"url": "https://github.com/dbierek/navptestworld",
+	"conditions": { "supportedGames": ["h3"] },
+	"data": {
+		"contentFolders": ["content"],
+		"blobFolders": ["blobs"],
+		"localisation": {
+			"UI_LOCATION_PARENT_ATOMICFORCE_NAVPTESTWORLD_COUNTRY": {
+				"english": "Modland"
+			},
+			"UI_LOCATION_ATOMICFORCE_NAVPTESTWORLD_COUNTRY": {
+				"english": "Navp Test World"
+			},
+			"UI_LOCATION_ATOMICFORCE_FREELANCER_COUNTRY": {
+				"english": "Freelancer Country"
+			},
+			"UI_LOCATION_PARENT_ATOMICFORCE_NAVPTESTWORLD_CITY": {
+				"english": "Navp Test World"
+			},
+			"UI_LOCATION_ATOMICFORCE_NAVPTESTWORLD_CITY": {
+				"english": "Navp Test World"
+			},
+			"UI_LOCATION_ATOMICFORCE_NAVPTESTWORLD_TITLE": {
+				"english": "Navp Test World"
+			},
+			"UI_LOCATION_ATOMICFORCE_FREELANCER_CITY": {
+				"english": "Freelancer"
+			},
+			"UI_LOCATION_ATOMICFORCE_FREELANCER_TITLE": {
+				"english": "Freelancer mission"
+			},
+			"UI_CONTRACT_ATOMICFORCE_NAVPTESTWORLD_TITLE": {
+				"english": "Navp Test World"
+			},
+			"UI_CONTRACT_ATOMICFORCE_NAVPTESTWORLD_DESC": {
+				"english": "Navp Test World. A world all about testing NAVPs"
+			},
+			"UI_CONTRACT_ATOMICFORCE_FREELANCER_TITLE": {
+				"english": "Freelancer"
+			},
+			"UI_CONTRACT_ATOMICFORCE_FREELANCER_DESC": {
+				"english": "Freelancer test. Battle NPCs"
+			},
+			"UI_ENTRANCE_ATOMICFORCE_NAVPTESTWORLD_DEFAULT_NAME": {
+				"english": "Navp Test World Entrance"
+			},
+			"UI_ENTRANCE_ATOMICFORCE_NAVPTESTWORLD_DEFAULT_DESCRIPTION": {
+				"english": "Entrance to the Navp Test World"
+			},
+			"UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_NAME": {
+				"english": "Freelancer Entrance"
+			},
+			"UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_DESCRIPTION": {
+				"english": "Entrance to the Freelancer mission"
+			}
 		}
-	],
+	},
 	"options": [
 		{
+			"id": "change-this-to-something-else-6a8c8b7aec35c7bb",
+			"type": "boolean",
 			"name": "Use custom navp for Romania",
-			"type": "checkbox",
-			"enabledByDefault": true,
-			"contentFolders": ["romania"]
+			"defaultValue": true,
+			"data": { "contentFolders": ["romania"] }
 		},
 		{
+			"id": "change-this-to-something-else-c722fac0e1270806",
+			"type": "boolean",
 			"name": "Use custom navp for The Final Test mission",
-			"type": "checkbox",
-			"enabledByDefault": true,
-			"contentFolders": ["polarbear"]
+			"defaultValue": true,
+			"data": { "contentFolders": ["polarbear"] }
 		}
-	],
-	"localisation": {
-		"english": {
-			"UI_LOCATION_PARENT_ATOMICFORCE_NAVPTESTWORLD_COUNTRY": "Modland",
-			"UI_LOCATION_ATOMICFORCE_NAVPTESTWORLD_COUNTRY": "Navp Test World",
-			"UI_LOCATION_ATOMICFORCE_FREELANCER_COUNTRY": "Freelancer Country",
-			"UI_LOCATION_PARENT_ATOMICFORCE_NAVPTESTWORLD_CITY": "Navp Test World",
-			"UI_LOCATION_ATOMICFORCE_NAVPTESTWORLD_CITY": "Navp Test World",
-			"UI_LOCATION_ATOMICFORCE_NAVPTESTWORLD_TITLE": "Navp Test World",
-			"UI_LOCATION_ATOMICFORCE_FREELANCER_CITY": "Freelancer",
-			"UI_LOCATION_ATOMICFORCE_FREELANCER_TITLE": "Freelancer mission",
-			"UI_CONTRACT_ATOMICFORCE_NAVPTESTWORLD_TITLE": "Navp Test World",
-			"UI_CONTRACT_ATOMICFORCE_NAVPTESTWORLD_DESC": "Navp Test World. A world all about testing NAVPs",
-			"UI_CONTRACT_ATOMICFORCE_FREELANCER_TITLE": "Freelancer",
-			"UI_CONTRACT_ATOMICFORCE_FREELANCER_DESC": "Freelancer test. Battle NPCs",
-			"UI_ENTRANCE_ATOMICFORCE_NAVPTESTWORLD_DEFAULT_NAME": "Navp Test World Entrance",
-			"UI_ENTRANCE_ATOMICFORCE_NAVPTESTWORLD_DEFAULT_DESCRIPTION": "Entrance to the Navp Test World",
-			"UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_NAME": "Freelancer Entrance",
-			"UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_DESCRIPTION": "Entrance to the Freelancer mission"
-		},
-		"french": {},
-		"italian": {},
-		"german": {},
-		"spanish": {},
-		"russian": {},
-		"chineseSimplified": {},
-		"chineseTraditional": {},
-		"japanese": {}
-	},
-	"packagedefinition": [
-		{
-			"type": "entity",
-			"partition": "season3",
-			"path": "[assembly:/_pro/scenes/atomicforce/navptestworld/scene_navptestworld.entity].entitytemplate"
-		},
-		{
-			"type": "entity",
-			"partition": "snug",
-			"path": "[assembly:/_pro/scenes/atomicforce/navptestworld/scene_freelancer.entity].entitytemplate"
-		}
-	],
-	"version": "0.1.0",
-	"frameworkVersion": "2.33.6",
-	"updateCheck": "https://github.com/dbierek/navptestworld/releases/latest/download/updates.json"
+	]
 }
