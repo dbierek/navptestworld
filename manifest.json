@@ -17,9 +17,6 @@
 			"UI_LOCATION_ATOMICFORCE_NAVPTESTWORLD_COUNTRY": {
 				"english": "Navp Test World"
 			},
-			"UI_LOCATION_ATOMICFORCE_FREELANCER_COUNTRY": {
-				"english": "Freelancer Country"
-			},
 			"UI_LOCATION_PARENT_ATOMICFORCE_NAVPTESTWORLD_CITY": {
 				"english": "Navp Test World"
 			},
@@ -29,35 +26,17 @@
 			"UI_LOCATION_ATOMICFORCE_NAVPTESTWORLD_TITLE": {
 				"english": "Navp Test World"
 			},
-			"UI_LOCATION_ATOMICFORCE_FREELANCER_CITY": {
-				"english": "Freelancer"
-			},
-			"UI_LOCATION_ATOMICFORCE_FREELANCER_TITLE": {
-				"english": "Freelancer mission"
-			},
 			"UI_CONTRACT_ATOMICFORCE_NAVPTESTWORLD_TITLE": {
 				"english": "Navp Test World"
 			},
 			"UI_CONTRACT_ATOMICFORCE_NAVPTESTWORLD_DESC": {
 				"english": "Navp Test World. A world all about testing NAVPs"
 			},
-			"UI_CONTRACT_ATOMICFORCE_FREELANCER_TITLE": {
-				"english": "Freelancer"
-			},
-			"UI_CONTRACT_ATOMICFORCE_FREELANCER_DESC": {
-				"english": "Freelancer test. Battle NPCs"
-			},
 			"UI_ENTRANCE_ATOMICFORCE_NAVPTESTWORLD_DEFAULT_NAME": {
 				"english": "Navp Test World Entrance"
 			},
 			"UI_ENTRANCE_ATOMICFORCE_NAVPTESTWORLD_DEFAULT_DESCRIPTION": {
 				"english": "Entrance to the Navp Test World"
-			},
-			"UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_NAME": {
-				"english": "Freelancer Entrance"
-			},
-			"UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_DESCRIPTION": {
-				"english": "Entrance to the Freelancer mission"
 			}
 		}
 	},
