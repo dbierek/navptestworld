@@ -3,7 +3,7 @@
 	"name": "NavpTestWorld",
 	"description": "A mod for testing custom NAVPs",
 	"authors": ["AtomicForce"],
-	"version": "0.1.0",
+	"version": "1.1.0",
 	"frameworkVersion": "3.0.1",
 	"url": "https://github.com/dbierek/navptestworld",
 	"conditions": { "supportedGames": ["h3"] },
@@ -42,14 +42,14 @@
 	},
 	"options": [
 		{
-			"id": "change-this-to-something-else-6a8c8b7aec35c7bb",
+			"id": "custom-navp-romania",
 			"type": "boolean",
 			"name": "Use custom navp for Romania",
 			"defaultValue": true,
 			"data": { "contentFolders": ["romania"] }
 		},
 		{
-			"id": "change-this-to-something-else-c722fac0e1270806",
+			"id": "custom-navp-final-test",
 			"type": "boolean",
 			"name": "Use custom navp for The Final Test mission",
 			"defaultValue": true,
