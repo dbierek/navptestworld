@@ -9,6 +9,11 @@
 			"WorldTransform": "1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0"
 		}
 	],
-	"Exits": [],
+	"Exits": [
+		{
+			"id": "7cbda2ab-7c30-4220-9f15-3fbf7fddac2f",
+			"WorldTransform": "1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -4, 0"
+		}
+	],
 	"AgencyPickups": []
 }

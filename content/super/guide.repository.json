@@ -1,0 +1,67 @@
+{
+	"5b112176-e1a0-4b77-beed-0a88f8b75019": {
+		"CarryAnimSetType": "EAST_SMALLOBJ",
+		"CommonName": "Kill List",
+		"Description": "UI_NAVPTESTWORLD_KILL_LIST_DESC",
+		"EnablePickUpOnRelease": true,
+		"EquipAbility": "EA_CANNOT_BE_EQUIPPED",
+		"HolsterAbility": "eHolsterQuestStorage",
+		"HudIcon": "30672555722460639",
+		"Image": "images/unlockables/item_perspective_c50f7a57-9e72-4029-b6f5-5ca125ee44ed_0.jpg",
+		"InventoryCategoryIcon": "QuestItem",
+		"InventoryCategoryName": "USBStick",
+		"IsCheckedWhenFrisked": true,
+		"ItemHandsCoverAnimLayer": "IH_ONEHANDED",
+		"ItemHandsIdle": "IH_ONEHANDED",
+		"ItemHandsUse": "IH_ONEHANDED",
+		"ItemType": "eOther_GenericPickup",
+		"Name_LOC": "UI_NAVPTESTWORLD_KILL_LIST_NAME",
+		"OnlineTraits": [
+			"NONE"
+		],
+		"Runtime": "9110179256062930",
+		"Title": "Kill List"
+	},
+	"0c511188-9b35-452e-aced-446fa83b640e": {
+		"CharacterSetIndex": 0.0,
+		"Description": "Super Targetman",
+		"Description_LOC": "actor_description",
+		"Image": "images/atomicforce/navptestworld/super_targetman.jpg",
+		"Name": "Super Targetman",
+		"Outfit": "ae2caa9a-1eb4-4b4f-8ac0-451fd2728f05",
+		"OutfitVariationIndex": 0.0,
+		"Tile": "images/atomicforce/navptestworld/super_targetman.jpg"
+	},
+	"11c36b2d-f8fd-4d78-8f2b-7aa6966c511f": {
+		"CharacterSetIndex": 0.0,
+		"Description": "Super Sidekick",
+		"Description_LOC": "actor_description",
+		"Image": "images/atomicforce/navptestworld/super_sidekick.jpg",
+		"Name": "Super Sidekick",
+		"Outfit": "4ffff1b8-adb9-40b4-a956-9ce57a2b169c",
+		"OutfitVariationIndex": 0.0,
+		"Tile": "images/atomicforce/navptestworld/super_sidekick.jpg"
+	},
+	"ae2caa9a-1eb4-4b4f-8ac0-451fd2728f05": {
+		"CommonName": "Outfit Super Targetman",
+		"Description": "Outfit Super Targetman",
+		"Name": "Outfit Super Targetman",
+		"Category": "",
+		"HeroDisguiseAvailable": false,
+		"Image": "",
+		"ImageTransparent": "",
+		"IsHitmanSuit": false,
+		"TokenID": ""
+	},
+	"4ffff1b8-adb9-40b4-a956-9ce57a2b169c": {
+		"CommonName": "Outfit Super Sidekick",
+		"Description": "Outfit Super Sidekick",
+		"Name": "Outfit Super Sidekick",
+		"Category": "",
+		"HeroDisguiseAvailable": false,
+		"Image": "",
+		"ImageTransparent": "",
+		"IsHitmanSuit": false,
+		"TokenID": ""
+	}
+}

@@ -1,7 +1,134 @@
 {
 	"Data": {
 		"EnableSaving": true,
-		"Objectives": [],
+		"Objectives": [
+			{
+				"Id": "c49cb3a4-2872-4986-a2dc-052c405062bb",
+				"Category": "primary",
+				"ObjectiveType": "setpiece",
+				"DisplayAsKillObjective": true,
+				"ForceShowOnLoadingScreen": true,
+				"IsHidden": false,
+				"BriefingName": "$($repository 0c511188-9b35-452e-aced-446fa83b640e).Name",
+				"Image": "images/atomicforce/navptestworld/super_targetman.jpg",
+				"HUDTemplate": {
+					"display": "Eliminate Super Targetman"
+				},
+				"BriefingText": "Eliminate Super Targetman",
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "0c511188-9b35-452e-aced-446fa83b640e"
+					}
+				}
+			},
+			{
+				"Id": "9fa1a6d6-d336-486a-ab05-b62af22e4ccb",
+				"Category": "primary",
+				"ObjectiveType": "custom",
+				"ForceShowOnLoadingScreen": true,
+				"Image": "images/unlockables/item_perspective_c50f7a57-9e72-4029-b6f5-5ca125ee44ed_0.jpg",
+				"BriefingName": "Get the Kill List",
+				"BriefingText": "Super Targetman carries a USB stick with a kill list on it. Take it from him.",
+				"HUDTemplate": {
+					"display": "Get the kill list from Super Targetman",
+					"iconType": 17
+				},
+				"Type": "statemachine",
+				"Definition": {
+					"Scope": "session",
+					"Context": {
+						"Targets": [
+							"5b112176-e1a0-4b77-beed-0a88f8b75019"
+						]
+					},
+					"States": {
+						"Start": {
+							"ItemPickedUp": {
+								"Condition": {
+									"$inarray": {
+										"in": "$.Targets",
+										"?": {
+											"$eq": [
+												"$.#",
+												"$Value.RepositoryId"
+											]
+										}
+									}
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"Id": "ce8373dc-4baa-4f1e-8cdf-46de988ad349",
+				"Category": "secondary",
+				"ObjectiveType": "kill",
+				"DisplayAsKillObjective": true,
+				"ExcludeFromScoring": true,
+				"Image": "images/atomicforce/navptestworld/super_sidekick.jpg",
+				"BriefingName": "$($repository 11c36b2d-f8fd-4d78-8f2b-7aa6966c511f).Name",
+				"BriefingText": "Eliminate Super Sidekick",
+				"HUDTemplate": {
+					"optional": true,
+					"display": "Eliminate Super Sidekick"
+				},
+				"Type": "statemachine",
+				"Definition": {
+					"Scope": "session",
+					"Context": {
+						"Targets": [
+							"11c36b2d-f8fd-4d78-8f2b-7aa6966c511f"
+						]
+					},
+					"States": {
+						"Start": {
+							"Kill": {
+								"Condition": {
+									"$inarray": {
+										"in": "$.Targets",
+										"?": {
+											"$eq": [
+												"$.#",
+												"$Value.RepositoryId"
+											]
+										}
+									}
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"Id": "75a8c0a1-4bcc-461f-be62-17a33bc3a8c4",
+				"Category": "secondary",
+				"ObjectiveType": "custom",
+				"ExcludeFromScoring": true,
+				"Image": "images/atomicforce/navptestworld/rubber_duck.jpg",
+				"BriefingName": "Destroy the Rubber Duck",
+				"BriefingText": "Super Targetman loves the rubber duck on the desk. Destroy it.",
+				"HUDTemplate": {
+					"optional": true,
+					"display": "Destroy the rubber duck",
+					"iconType": 17
+				},
+				"Type": "statemachine",
+				"Definition": {
+					"Scope": "session",
+					"States": {
+						"Start": {
+							"RubberDuckDestroyed": {
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			}
+		],
 		"Bricks": [],
 		"VR": [],
 		"GameChangers": [],

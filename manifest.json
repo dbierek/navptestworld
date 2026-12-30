@@ -3,7 +3,7 @@
 	"name": "NavpTestWorld",
 	"description": "A mod for testing custom NAVPs",
 	"authors": ["AtomicForce"],
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"frameworkVersion": "3.0.1",
 	"url": "https://github.com/dbierek/navptestworld",
 	"conditions": { "supportedGames": ["h3"] },
@@ -11,6 +11,12 @@
 		"contentFolders": ["content"],
 		"blobFolders": ["blobs"],
 		"localisation": {
+			"UI_NAVPTESTWORLD_KILL_LIST_NAME": {
+				"english": "Kill List"
+			},
+			"UI_NAVPTESTWORLD_KILL_LIST_DESC": {
+				"english": "A USB stick with the names of everybody that Super Targetman wants gone."
+			},
 			"UI_LOCATION_PARENT_ATOMICFORCE_NAVPTESTWORLD_COUNTRY": {
 				"english": "Modland"
 			},

@@ -46,5 +46,37 @@
   {
     "hash": "00EF43A8410D9FBA",
     "IOI String": "[assembly:/_pro/scenes/atomicforce/missions/navptestworld/_scene_mission_polarbear_module_005.navp].pc_navp"
+  },
+  {
+    "hash": "0061CEBB4DA80F0D",
+    "IOI String": "[assembly:/_pro/characters/templates/atomicforce/navptestworld/charset_super_targetman.entitytemplate].pc_entitytemplate"
+  },
+  {
+    "hash": "00DB8577C4E937C8",
+    "IOI String": "[assembly:/_pro/characters/templates/atomicforce/navptestworld/charset_super_targetman.entitytemplate].pc_entityblueprint"
+  },
+  {
+    "hash": "009B0B7260C1C5A6",
+    "IOI String": "[assembly:/_pro/characters/templates/atomicforce/navptestworld/outfit_super_targetman_actor_v0.entitytemplate].pc_entitytemplate"
+  },
+  {
+    "hash": "0054B53FC62A4C39",
+    "IOI String": "[assembly:/_pro/characters/templates/atomicforce/navptestworld/outfit_super_targetman_actor_v0.entitytemplate].pc_entityblueprint"
+  },
+  {
+    "hash": "00D2CEB976A8E234",
+    "IOI String": "[assembly:/_pro/characters/templates/atomicforce/navptestworld/charset_super_sidekick.entitytemplate].pc_entitytemplate"
+  },
+  {
+    "hash": "00298DE4F19636D2",
+    "IOI String": "[assembly:/_pro/characters/templates/atomicforce/navptestworld/charset_super_sidekick.entitytemplate].pc_entityblueprint"
+  },
+  {
+    "hash": "008F9DAA8CBFEACE",
+    "IOI String": "[assembly:/_pro/characters/templates/atomicforce/navptestworld/outfit_super_sidekick_actor_v0.entitytemplate].pc_entitytemplate"
+  },
+  {
+    "hash": "0077E59D6FAC8DA7",
+    "IOI String": "[assembly:/_pro/characters/templates/atomicforce/navptestworld/outfit_super_sidekick_actor_v0.entitytemplate].pc_entityblueprint"
   }
 ]
