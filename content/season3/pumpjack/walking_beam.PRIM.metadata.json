@@ -1,0 +1,12 @@
+{
+	"id": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/walking_beam.prim].pc_prim",
+	"type": "PRIM",
+	"compressed": false,
+	"scrambled": false,
+	"references": [
+		{
+			"id": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_moving.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

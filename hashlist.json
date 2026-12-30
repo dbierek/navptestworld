@@ -46,5 +46,285 @@
   {
     "hash": "00EF43A8410D9FBA",
     "IOI String": "[assembly:/_pro/scenes/atomicforce/missions/navptestworld/_scene_mission_polarbear_module_005.navp].pc_navp"
+  },
+  {
+    "hash": "00A3CA1237C0B0FF",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_static.texture?/diffuse.tex](ascolormap).pc_tex"
+  },
+  {
+    "hash": "00704A4023B43A9A",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_static.texture?/diffuse.tex](ascolormap).pc_mipblock1"
+  },
+  {
+    "hash": "003DBF60C36E022C",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_static.texture?/normal.tex](asnormalmap).pc_tex"
+  },
+  {
+    "hash": "00648CA0E38359B0",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_static.texture?/normal.tex](asnormalmap).pc_mipblock1"
+  },
+  {
+    "hash": "00034879CACB657C",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_static.texture?/specular.tex](ascolormap).pc_tex"
+  },
+  {
+    "hash": "00942F9E866F6B1B",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_static.texture?/specular.tex](ascolormap).pc_mipblock1"
+  },
+  {
+    "hash": "00DFFCAC9077A8FD",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_static.mi].pc_mi"
+  },
+  {
+    "hash": "005500ED8CE4602A",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_static.mi].pc_entitytype"
+  },
+  {
+    "hash": "007B950BECDF64C2",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_static.mi].pc_entityblueprint"
+  },
+  {
+    "hash": "00CA2CE35177FB75",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_moving.texture?/diffuse.tex](ascolormap).pc_tex"
+  },
+  {
+    "hash": "002EFB31B7A99CE8",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_moving.texture?/diffuse.tex](ascolormap).pc_mipblock1"
+  },
+  {
+    "hash": "000DFCCE4A55CC6E",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_moving.texture?/normal.tex](asnormalmap).pc_tex"
+  },
+  {
+    "hash": "00C43F6A2C74C5B6",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_moving.texture?/normal.tex](asnormalmap).pc_mipblock1"
+  },
+  {
+    "hash": "00D22BAF756F0D62",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_moving.texture?/specular.tex](ascolormap).pc_tex"
+  },
+  {
+    "hash": "00B5186D0408742B",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_moving.texture?/specular.tex](ascolormap).pc_mipblock1"
+  },
+  {
+    "hash": "00B352D7EC6DA19C",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_moving.mi].pc_mi"
+  },
+  {
+    "hash": "0010BE185FC26858",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_moving.mi].pc_entitytype"
+  },
+  {
+    "hash": "00B567C4559C959D",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_moving.mi].pc_entityblueprint"
+  },
+  {
+    "hash": "0018DC7B1A72890A",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_radiator.texture?/diffuse.tex](ascolormap).pc_tex"
+  },
+  {
+    "hash": "00E9A89BEDB4D9B8",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_radiator.texture?/diffuse.tex](ascolormap).pc_mipblock1"
+  },
+  {
+    "hash": "00F68829D29FC824",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_radiator.texture?/normal.tex](asnormalmap).pc_tex"
+  },
+  {
+    "hash": "00F9F8E156AB2833",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_radiator.texture?/normal.tex](asnormalmap).pc_mipblock1"
+  },
+  {
+    "hash": "00A88A3C41B157A2",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_radiator.texture?/specular.tex](ascolormap).pc_tex"
+  },
+  {
+    "hash": "0017827A98AB2D19",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_radiator.texture?/specular.tex](ascolormap).pc_mipblock1"
+  },
+  {
+    "hash": "001BC9BCBDE4C4B6",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_radiator.mi].pc_mi"
+  },
+  {
+    "hash": "00E9C8B9F557B444",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_radiator.mi].pc_entitytype"
+  },
+  {
+    "hash": "00485AFBC47C101A",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_radiator.mi].pc_entityblueprint"
+  },
+  {
+    "hash": "00B932096CEF118E",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_radiator.texture?/heat.tex](ascolormap).pc_tex"
+  },
+  {
+    "hash": "007C39E883C10937",
+    "IOI String": "[assembly:/_pro/environment/textures/props/atomicforce/pumpjack_radiator.texture?/heat.tex](ascolormap).pc_mipblock1"
+  },
+  {
+    "hash": "00CEC04217DFED53",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_radiator_hot.mi].pc_mi"
+  },
+  {
+    "hash": "004BF28EA6F96AF2",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_radiator_hot.mi].pc_entitytype"
+  },
+  {
+    "hash": "001E7246E6280E51",
+    "IOI String": "[assembly:/_pro/environment/materials/props/atomicforce/pumpjack_radiator_hot.mi].pc_entityblueprint"
+  },
+  {
+    "hash": "0098A7B7442DAF7F",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/base.prim].pc_prim"
+  },
+  {
+    "hash": "004DF4EA8DADE6EB",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/base.prim].pc_coll"
+  },
+  {
+    "hash": "00367D383F03928E",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/bridle_upper.prim].pc_prim"
+  },
+  {
+    "hash": "0080C45FEEAEC308",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/bridle_upper.prim].pc_coll"
+  },
+  {
+    "hash": "00AC56074D2659BC",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/carrier_bar.prim].pc_prim"
+  },
+  {
+    "hash": "00F2229763096C04",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/carrier_bar.prim].pc_coll"
+  },
+  {
+    "hash": "006C6EA661D2345B",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/control_console.prim].pc_prim"
+  },
+  {
+    "hash": "00A18B8A1ACD2D31",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/control_console.prim].pc_coll"
+  },
+  {
+    "hash": "00033B1D4B00D8B8",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/cooling_fan.prim].pc_prim"
+  },
+  {
+    "hash": "00F0164CE4CA703F",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/cooling_fan.prim].pc_coll"
+  },
+  {
+    "hash": "0043EC26952FC44F",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/counterweight_l.prim].pc_prim"
+  },
+  {
+    "hash": "0099DCA13FDB5643",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/counterweight_l.prim].pc_coll"
+  },
+  {
+    "hash": "00663924789F9CFD",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/counterweight_r.prim].pc_prim"
+  },
+  {
+    "hash": "00465A37B08F3C17",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/counterweight_r.prim].pc_coll"
+  },
+  {
+    "hash": "001F9DCA1CA7198F",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/crank_l.prim].pc_prim"
+  },
+  {
+    "hash": "006C9BCB3F04C83F",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/crank_l.prim].pc_coll"
+  },
+  {
+    "hash": "0098AC4F2D8FCDE9",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/crank_r.prim].pc_prim"
+  },
+  {
+    "hash": "00D326D0F50F7F03",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/crank_r.prim].pc_coll"
+  },
+  {
+    "hash": "00C7A6DDD7E4CB01",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/drive_unit.prim].pc_prim"
+  },
+  {
+    "hash": "00A52AD6FCD432D6",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/radiator.prim].pc_prim"
+  },
+  {
+    "hash": "00EA17CB0077467D",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/radiator_hot.prim].pc_prim"
+  },
+  {
+    "hash": "00AAFF415952AD58",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/drive_unit.prim].pc_coll"
+  },
+  {
+    "hash": "00BEC81D24B2CC8F",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/equalizer.prim].pc_prim"
+  },
+  {
+    "hash": "00821C9ACA25399A",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/equalizer.prim].pc_coll"
+  },
+  {
+    "hash": "00B7FF8FE34E05E0",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/horsehead.prim].pc_prim"
+  },
+  {
+    "hash": "002B30ECDE0B8CE9",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/horsehead.prim].pc_coll"
+  },
+  {
+    "hash": "003249BBA4598003",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/pitman_arm_l.prim].pc_prim"
+  },
+  {
+    "hash": "00D99DF8B984CDBE",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/pitman_arm_l.prim].pc_coll"
+  },
+  {
+    "hash": "00C86E9A7D953E5C",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/pitman_arm_r.prim].pc_prim"
+  },
+  {
+    "hash": "00DB9D83E16E9DFC",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/pitman_arm_r.prim].pc_coll"
+  },
+  {
+    "hash": "006D807DF01E169B",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/samson_post.prim].pc_prim"
+  },
+  {
+    "hash": "0043DC312D75BE50",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/samson_post.prim].pc_coll"
+  },
+  {
+    "hash": "002961C1E1B1F6DE",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/walking_beam.prim].pc_prim"
+  },
+  {
+    "hash": "002C316B86D38209",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/walking_beam.prim].pc_coll"
+  },
+  {
+    "hash": "006F8A56E5D33644",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/wellhead.prim].pc_prim"
+  },
+  {
+    "hash": "00E621B5DFA9C131",
+    "IOI String": "[assembly:/_pro/environment/geometry/props/atomicforce/pumpjack.wl2?/wellhead.prim].pc_coll"
+  },
+  {
+    "hash": "00D45467610F5E10",
+    "IOI String": "[assembly:/_pro/environment/templates/props/atomicforce/pumpjack.template?/pumpjack.entitytemplate].pc_entitytype"
+  },
+  {
+    "hash": "004FA105529BECE2",
+    "IOI String": "[assembly:/_pro/environment/templates/props/atomicforce/pumpjack.template?/pumpjack.entitytemplate].pc_entityblueprint"
   }
 ]
